@@ -1,13 +1,13 @@
 {
- "actualizado": "Actualizado a 23 de diciembre de 2026 a las 11:22",
+ "actualizado": "Actualizado a 23 de diciembre de 2026 a las 12:33",
  "fechaReferencia": "2026-12-23",
  "tecnicos": [
   "Bernardo",
+  "Escudero",
   "Escudero (Samuel de apoyo)",
   "Guillermo",
   "Jose Juan",
   "Luisma",
-  "Nuevo técnico de Diego",
   "Oscar",
   "Propio",
   "Propio de Pier",
@@ -38,8 +38,24 @@
     },
     {
      "fecha": "2026-12-26",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Oscar",
+     "estado": "confirmado",
+     "titulo": "MAGIA DESDE EL FUTURO",
+     "hora": "18:00",
+     "horaEtiqueta": "hora",
+     "color": "#0cbae9",
+     "hayNota": false,
+     "localidad": "Montesinos",
+     "recinto": "Auditorio de la Escuela Municipal de Música y Cultura",
+     "tecnicoTexto": "Oscar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
+     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
+    },
+    {
+     "fecha": "2026-12-26",
+     "tecnico": "Oscar",
+     "estado": "sin-confirmar",
      "titulo": "UN GENIO CON MUCHA MAGIA",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -47,10 +63,10 @@
      "hayNota": true,
      "localidad": "Elda",
      "recinto": "AUDITORIO ADOC JOSÉ AMAT JOVER",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
-     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Sin técnico de sala identificado <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Falta técnico</span></p><p class=\"sala-line\">Auditorio ADOC José Amat Jover · Elda · Centralita</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:965383025\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Centralita ADOC: 965 38 30 25</a></div></div><div class=\"note-wrap\"><div class=\"note\"><span class=\"note-label\">Nota en la hoja de ruta</span>No he llamado a Oscar todavia</div></div>"
+     "tecnicoTexto": "Oscar",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
+     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Sin técnico de sala identificado <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Falta técnico</span></p><p class=\"sala-line\">Auditorio ADOC José Amat Jover · Elda · Centralita</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:965383025\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Centralita ADOC: 965 38 30 25</a></div></div><div class=\"note-wrap\"><div class=\"note\"><span class=\"note-label\">Nota en la hoja de ruta</span>Ira un compañero de Oscar</div></div>"
     },
     {
      "fecha": "2026-12-26",
@@ -83,22 +99,6 @@
      "estadoClase": "badge badge-red",
      "estadoTexto": "Sin técnico",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Fran (Sonido Domenech) <span class=\"chip-status\">Documentado en HDR</span></p><p class=\"sala-line\">Carpa Navidad (Gran Vía) · Fuente Álamo de Murcia · Proveedor de sonido</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:695405690\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>695 40 56 90</a><a class=\"contact-link\" href=\"tel:658987162\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Paco (producción local · Carver): 658 98 71 62</a></div><p class=\"match-warn\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Cruzado por localidad y tipo de recinto; comprueba que es esta sala.</p></div>"
-    },
-    {
-     "fecha": "2026-12-26",
-     "tecnico": "Oscar",
-     "estado": "sin-confirmar",
-     "titulo": "MAGIA DESDE EL FUTURO",
-     "hora": "--:--",
-     "horaEtiqueta": "sin hora",
-     "color": "#0cbae9",
-     "hayNota": false,
-     "localidad": "Montesinos",
-     "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Oscar",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
-     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Sin técnico de sala identificado <span class=\"chip-status\">Contacto facilitado por Zeus</span></p><p class=\"sala-line\">Recinto por confirmar · Los Montesinos · Técnico municipal de Cultura</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:649138063\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Javier (técnico de Cultura): 649 13 80 63</a></div><p class=\"match-warn\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>El calendario no dice el recinto: este es el único recinto de Montesinos en la base de datos.</p></div>"
     }
    ]
   },
@@ -110,7 +110,7 @@
     {
      "fecha": "2026-12-27",
      "tecnico": "Bernardo",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "CAPERUCITA Y FEROZ",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -119,14 +119,14 @@
      "localidad": "Arganda Del Rey",
      "recinto": "Auditorio Montserrat Caballé",
      "tecnicoTexto": "Bernardo",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Miguel Ángel <span class=\"chip-status\">Documentado en HDR</span></p><p class=\"sala-line\">Auditorio Montserrat Caballé · Arganda del Rey · Técnico del recinto (extensión)</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:918711344\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>918 71 13 44 ext. 5800</a></div></div>"
     },
     {
      "fecha": "2026-12-27",
      "tecnico": "Samuel",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "GALA DE MAGIA",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -135,14 +135,14 @@
      "localidad": "Alicante",
      "recinto": "Teatro Corfú",
      "tecnicoTexto": "Samuel",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Rafael <span class=\"chip-status\">Documentado en HDR</span></p><p class=\"sala-line\">Teatro Corfú 7 · Alicante · Técnico del recinto</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:681004591\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>681 00 45 91</a></div></div>"
     },
     {
      "fecha": "2026-12-27",
      "tecnico": "Sergio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "IMAGILUSION",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -151,14 +151,14 @@
      "localidad": "Beniel",
      "recinto": "Teatro Pujarte",
      "tecnicoTexto": "Sergio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Jorge (Soundbas) <span class=\"chip-status\">Contacto facilitado por oficina</span></p><p class=\"sala-line\">Teatro Pujante · Beniel · Proveedor técnico</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:667799633\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>667 799 633</a></div></div>"
     },
     {
      "fecha": "2026-12-27",
      "tecnico": "Propio de Pier",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "DREAMING BUBBLES",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -167,8 +167,8 @@
      "localidad": "Alcobendas",
      "recinto": "Teatro Auditorio Ciudad de Alcobendas",
      "tecnicoTexto": "Propio de Pier",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">José Antonio Torres <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Por confirmar</span></p><p class=\"sala-line\">Teatro Auditorio Ciudad de Alcobendas · Alcobendas · Contacto técnico publicado</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:916597735\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>91 659 77 35 ext. 2629</a></div></div>"
     }
    ]
@@ -181,7 +181,7 @@
     {
      "fecha": "2026-12-28",
      "tecnico": "Samuel",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "DOS PAYASOS CON MUCHA MAGIA",
      "hora": "17:30",
      "horaEtiqueta": "hora",
@@ -190,14 +190,14 @@
      "localidad": "Fuenlabrada",
      "recinto": "teatro Josep Carreras de Fuenlabrada",
      "tecnicoTexto": "Samuel",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Sin técnico de sala identificado <span class=\"chip-status\">Contacto facilitado por Zeus</span></p><p class=\"sala-line\">Teatro Josep Carreras · Fuenlabrada · Contacto de coordinación</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:625013334\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Isabel (coordinación): 625 01 33 34</a></div></div>"
     },
     {
      "fecha": "2026-12-28",
      "tecnico": "Sergio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "IMAGILUSION",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -206,8 +206,8 @@
      "localidad": "Hondon de los Frailes",
      "recinto": "Teatro Auditorio",
      "tecnicoTexto": "Sergio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Juan <span class=\"chip-status\">Contacto facilitado por oficina</span></p><p class=\"sala-line\">Teatro Auditorio · Hondón de los Frailes · Contacto del recinto / bolo</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:680861288\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>680 861 288</a><a class=\"contact-link\" href=\"tel:618933793\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Alejandra (Policía Local): 618 93 37 93</a></div></div>"
     },
     {
@@ -229,7 +229,7 @@
     {
      "fecha": "2026-12-28",
      "tecnico": "Propio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "CÁROL TOMÁS EGB",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -238,8 +238,8 @@
      "localidad": "Irún",
      "recinto": "Irun Zuzenean aretoa",
      "tecnicoTexto": "Propio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -284,7 +284,7 @@
     {
      "fecha": "2026-12-29",
      "tecnico": "Sergio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "IMAGILUSION PRINCESAS",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -293,8 +293,8 @@
      "localidad": "Almassora",
      "recinto": "Teatro de Almassora",
      "tecnicoTexto": "Sergio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Rukatansky <span class=\"chip-status\">Contacto facilitado por oficina</span></p><p class=\"sala-line\">Teatro de Almassora · Almassora · Técnico del recinto</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:619750979\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>619 75 09 79</a><a class=\"contact-link\" href=\"tel:692105572\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Nora (responsable de Rukatansky): 692 10 55 72</a></div></div>"
     }
    ]
@@ -307,7 +307,7 @@
     {
      "fecha": "2026-12-30",
      "tecnico": "Guillermo",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "DREAMING BUBBLES",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -316,14 +316,14 @@
      "localidad": "El Ejido",
      "recinto": "Teatro Auditorio de El Ejido",
      "tecnicoTexto": "Guillermo",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2026-12-30",
      "tecnico": "Sergio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "IMAGILUSION",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -332,14 +332,14 @@
      "localidad": "Fuenlabrada",
      "recinto": "Plaza de la Constitución",
      "tecnicoTexto": "Sergio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Sin técnico de sala identificado <span class=\"chip-status\">Contacto facilitado por Zeus</span></p><p class=\"sala-line\">Plaza de la Constitución · Fuenlabrada · Contacto de coordinación</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:625013334\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Isabel (coordinación): 625 01 33 34</a></div></div>"
     },
     {
      "fecha": "2026-12-30",
      "tecnico": "Bernardo",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "EL PEQUEÑO MUNDO DE MUSICA",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -348,8 +348,8 @@
      "localidad": "Fortuna",
      "recinto": "Recinto por confirmar",
      "tecnicoTexto": "Bernardo",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -362,7 +362,7 @@
     {
      "fecha": "2026-12-31",
      "tecnico": "Samuel",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "UN GENIO CON MUCHA MAGIA",
      "hora": "11:30",
      "horaEtiqueta": "hora",
@@ -371,8 +371,8 @@
      "localidad": "Baza",
      "recinto": "Calle",
      "tecnicoTexto": "Samuel",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -385,7 +385,7 @@
     {
      "fecha": "2027-01-02",
      "tecnico": "Sergio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "IMAGILUSION",
      "hora": "17:00",
      "horaEtiqueta": "hora",
@@ -394,14 +394,14 @@
      "localidad": "Almoradi",
      "recinto": "Teatro Cortés",
      "tecnicoTexto": "Sergio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Sin técnico de sala identificado <span class=\"chip-status\">Confirmado por Samuel</span></p><p class=\"sala-line\">Teatro Cortés · Almoradí · Coordinación operativa (no técnico del recinto)</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:651591708\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Lumaky – Eventos Coliseum (coordinación): 651 59 17 08</a></div></div>"
     },
     {
      "fecha": "2027-01-02",
      "tecnico": "Propio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "CÁROL TOMAS EGB",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -410,14 +410,14 @@
      "localidad": "Mélida",
      "recinto": "Auditorio Trinquete",
      "tecnicoTexto": "Propio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-01-02",
      "tecnico": "Escudero (Samuel de apoyo)",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "PERDIDO EN LOS 80",
      "hora": "19:30",
      "horaEtiqueta": "hora",
@@ -426,8 +426,8 @@
      "localidad": "Albatera",
      "recinto": "Casa de la Cultura Miguel Hernández",
      "tecnicoTexto": "Escudero (Samuel de apoyo)",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -456,7 +456,7 @@
     {
      "fecha": "2027-01-03",
      "tecnico": "Samuel",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "DREAMING BUBBLES",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -465,8 +465,8 @@
      "localidad": "Callosa del Segura",
      "recinto": "Teatro Reina Sofia",
      "tecnicoTexto": "Samuel",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Severo <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Histórico · confirmar vigencia</span></p><p class=\"sala-line\">Casa de Cultura Reina Sofía · Callosa de Segura · Contacto técnico según HDR</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:663172284\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>663 17 22 84</a></div></div>"
     },
     {
@@ -503,7 +503,7 @@
     },
     {
      "fecha": "2027-01-03",
-     "tecnico": "Nuevo técnico de Diego",
+     "tecnico": "Escudero",
      "estado": "sin-confirmar",
      "titulo": "PERDIDO EN LOS 80",
      "hora": "19:00",
@@ -512,7 +512,7 @@
      "hayNota": false,
      "localidad": "Ribaforada",
      "recinto": "Casa de Cultura de Ribaforada",
-     "tecnicoTexto": "Nuevo técnico de Diego",
+     "tecnicoTexto": "Escudero",
      "estadoClase": "badge badge-amber",
      "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
@@ -607,7 +607,7 @@
     {
      "fecha": "2027-01-04",
      "tecnico": "Sergio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "IMAGILUSION PRINCESAS",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -616,8 +616,8 @@
      "localidad": "Arganda Del Rey",
      "recinto": "Recinto por confirmar",
      "tecnicoTexto": "Sergio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Miguel Ángel <span class=\"chip-status\">Documentado en HDR</span></p><p class=\"sala-line\">Auditorio Montserrat Caballé · Arganda del Rey · Técnico del recinto (extensión)</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:918711344\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>918 71 13 44 ext. 5800</a></div><p class=\"match-warn\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>El calendario no dice el recinto: este es el único recinto de Arganda Del Rey en la base de datos.</p></div>"
     }
    ]
@@ -845,7 +845,7 @@
      "tecnicoTexto": "Sergio",
      "estadoClase": "badge badge-amber",
      "estadoTexto": "Sin confirmar",
-     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
+     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Kai <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Por confirmar</span></p><p class=\"sala-line\">Teatro Cervantes · Valladolid · Técnico del recinto</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:711255070\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>711 25 50 70</a></div><p class=\"match-warn\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>El calendario no dice el recinto: este es el único recinto de Valladolid en la base de datos.</p></div>"
     }
    ]
   },
@@ -1203,7 +1203,7 @@
      "tecnicoTexto": "Sin asignar",
      "estadoClase": "badge badge-red",
      "estadoTexto": "Sin técnico",
-     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
+     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Kai <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Por confirmar</span></p><p class=\"sala-line\">Teatro Cervantes · Valladolid · Técnico del recinto</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:711255070\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>711 25 50 70</a></div></div>"
     },
     {
      "fecha": "2027-01-31",
@@ -1219,7 +1219,7 @@
      "tecnicoTexto": "Sin asignar",
      "estadoClase": "badge badge-red",
      "estadoTexto": "Sin técnico",
-     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
+     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Kai <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Por confirmar</span></p><p class=\"sala-line\">Teatro Cervantes · Valladolid · Técnico del recinto</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:711255070\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>711 25 50 70</a></div></div>"
     },
     {
      "fecha": "2027-01-31",
@@ -1267,7 +1267,7 @@
      "tecnicoTexto": "Sin asignar",
      "estadoClase": "badge badge-red",
      "estadoTexto": "Sin técnico",
-     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
+     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Miguel <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Por confirmar</span></p><p class=\"sala-line\">Fundación Caixa · Callosa d&#x27;en Sarrià · Técnico del recinto</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:670312019\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>670 31 20 19</a></div><p class=\"match-warn\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>El calendario no dice el recinto: este es el único recinto de Callosa D&#x27;en Sarría en la base de datos.</p></div>"
     },
     {
      "fecha": "2027-01-31",
@@ -1771,7 +1771,7 @@
      "tecnicoTexto": "Sin asignar",
      "estadoClase": "badge badge-red",
      "estadoTexto": "Sin técnico",
-     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
+     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Kai <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Por confirmar</span></p><p class=\"sala-line\">Teatro Cervantes · Valladolid · Técnico del recinto</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:711255070\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>711 25 50 70</a></div><p class=\"match-warn\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>El calendario no dice el recinto: este es el único recinto de Valladolid en la base de datos.</p></div>"
     }
    ]
   },
@@ -2291,7 +2291,7 @@
      "tecnicoTexto": "Sin asignar",
      "estadoClase": "badge badge-red",
      "estadoTexto": "Sin técnico",
-     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
+     "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Kai <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Por confirmar</span></p><p class=\"sala-line\">Teatro Cervantes · Valladolid · Técnico del recinto</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:711255070\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>711 25 50 70</a></div><p class=\"match-warn\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>El calendario no dice el recinto: este es el único recinto de Valladolid en la base de datos.</p></div>"
     },
     {
      "fecha": "2027-03-06",
