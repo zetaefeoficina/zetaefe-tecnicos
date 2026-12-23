@@ -1,5 +1,5 @@
 {
- "actualizado": "Actualizado a 23 de diciembre de 2026 a las 11:11",
+ "actualizado": "Actualizado a 23 de diciembre de 2026 a las 11:22",
  "fechaReferencia": "2026-12-23",
  "tecnicos": [
   "Bernardo",
@@ -455,7 +455,7 @@
    "actuaciones": [
     {
      "fecha": "2027-01-03",
-     "tecnico": "Guillermo",
+     "tecnico": "Samuel",
      "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "18:00",
@@ -464,7 +464,7 @@
      "hayNota": false,
      "localidad": "Callosa del Segura",
      "recinto": "Teatro Reina Sofia",
-     "tecnicoTexto": "Guillermo",
+     "tecnicoTexto": "Samuel",
      "estadoClase": "badge badge-amber",
      "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Severo <span class=\"chip-status\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>Histórico · confirmar vigencia</span></p><p class=\"sala-line\">Casa de Cultura Reina Sofía · Callosa de Segura · Contacto técnico según HDR</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:663172284\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>663 17 22 84</a></div></div>"
