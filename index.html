@@ -15,7 +15,10 @@ header{background:#fff;border-bottom:4px solid #0cbae9;padding:14px 16px 12px}
 .updated{margin:2px 0 0;color:#5a6472;font-size:14px}
 .filters{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #dde3e8;padding:10px 16px}
 .filters-inner{max-width:1100px;margin:0 auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.filters select,.filters button{font:inherit;font-size:15px;padding:8px 10px;border:1px solid #c4ccd4;border-radius:999px;background:#fff;color:#0a0c14}
+.filters select,.filters button,.filters input{font:inherit;font-size:15px;padding:8px 10px;border:1px solid #c4ccd4;border-radius:999px;background:#fff;color:#0a0c14}
+.search-row{max-width:1100px;margin:0 auto 8px}
+.search-row input{width:100%;padding:10px 14px}
+.search-row input:focus{outline:2px solid #0cbae9;outline-offset:1px;border-color:#0cbae9}
 .filters button{cursor:pointer;font-weight:600}
 .filters button.active{background:#0a0c14;color:#fff;border-color:#0a0c14}
 main{max-width:1100px;margin:0 auto;padding:16px 12px 40px}
@@ -74,6 +77,8 @@ footer{text-align:center;color:#8a94a1;font-size:13px;padding:0 16px 28px}
  .filters{padding:8px 8px}
  .filters-inner{flex-wrap:nowrap;overflow-x:auto;gap:6px;-webkit-overflow-scrolling:touch}
  .filters select,.filters button{font-size:11.5px;padding:7px 5px;flex:0 0 auto}
+ .search-row{margin-bottom:6px}
+ .search-row input{font-size:16px;padding:9px 12px}
  #tech{width:96px} #day{width:76px}
  main{padding:12px 10px 32px}
  .day-band{margin:0 -10px 10px;font-size:17px}
@@ -159,7 +164,7 @@ footer{text-align:center;color:#8a94a1;font-size:13px;padding:0 16px 28px}
 </svg>
 <div class="header-text"><h1>Técnicos</h1><p class="updated" id="updated">Cargando…</p></div>
 </div></header>
-<div class="filters"><div class="filters-inner">
+<div class="filters"><div class="search-row"><input id="search" type="search" placeholder="Buscar espectáculo, localidad, recinto o técnico…" aria-label="Buscar"></div><div class="filters-inner">
 <select id="tech" aria-label="Todos los técnicos"><option value="">Todos los técnicos</option></select>
 <button type="button" data-filter="todas" class="active">Todas</button>
 <button type="button" data-filter="sin-tecnico">Sin técnico</button>
@@ -173,14 +178,18 @@ footer{text-align:center;color:#8a94a1;font-size:13px;padding:0 16px 28px}
 <footer>ZF Producciones · Técnicos</footer>
 <script>
 let mode='todas';
-const tech=document.getElementById('tech'),day=document.getElementById('day'),empty=document.getElementById('empty');
+const tech=document.getElementById('tech'),day=document.getElementById('day'),empty=document.getElementById('empty'),search=document.getElementById('search');
+const norm=t=>String(t??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const stripTags=h=>String(h??'').replace(/<[^>]*>/g,' ');
+function salaName(a){const m=String(a.detallesHtml||'').match(/class="sala-name">([\s\S]*?)<\/p>/);return m?stripTags(m[1]):'';}
 let TODAY=new Date();
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const personIco='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5z"/></svg>';
 function cardHtml(a){
  const time='<span class="time" style="background:'+esc(a.color)+'"><span class="time-h">'+esc(a.hora)+'</span><span class="time-l">'+esc(a.horaEtiqueta)+'</span></span>';
  const timeBlock=a.hayNota?'<span class="time-wrap">'+time+'<span class="postit-tag">Hay nota</span></span>':time;
- return '<article class="card" data-date="'+esc(a.fecha)+'" data-technician="'+esc(a.tecnico)+'" data-state="'+esc(a.estado)+'">'
+ const buscar=norm([a.titulo,a.localidad,a.recinto,a.tecnico,a.tecnicoTexto,salaName(a)].join(' '));
+ return '<article class="card" data-date="'+esc(a.fecha)+'" data-technician="'+esc(a.tecnico)+'" data-state="'+esc(a.estado)+'" data-search="'+esc(buscar)+'">'
  +'<button type="button" class="card-toggle" aria-expanded="false" aria-label="Desplegar ficha de '+esc(a.titulo)+'">'
  +timeBlock
  +'<span class="titles"><span class="card-title">'+esc(a.titulo)+'</span>'
@@ -192,9 +201,10 @@ function cardHtml(a){
 function apply(){
  let visible=0;
  const limit=new Date(TODAY);limit.setDate(limit.getDate()+parseInt(day.value,10)-1);
+ const terms=norm(search.value).split(/\s+/).filter(Boolean);
  document.querySelectorAll('.card').forEach(c=>{
   const d=new Date(c.dataset.date+'T00:00:00');
-  const ok=(!tech.value||c.dataset.technician===tech.value)&&(d>=TODAY&&d<=limit)&&(mode==='todas'||c.dataset.state===mode);
+  const ok=(!tech.value||c.dataset.technician===tech.value)&&(d>=TODAY&&d<=limit)&&(mode==='todas'||c.dataset.state===mode)&&terms.every(t=>(c.dataset.search||'').includes(t));
   c.style.display=ok?'':'none'; if(ok)visible++;
  });
  document.querySelectorAll('.day').forEach(s=>{
@@ -208,7 +218,7 @@ function bind(){
   document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));
   apply();
  }));
- tech.addEventListener('change',apply);day.addEventListener('change',apply);
+ tech.addEventListener('change',apply);day.addEventListener('change',apply);search.addEventListener('input',apply);
  document.querySelectorAll('.card').forEach(c=>{
   const btn=c.querySelector('.card-toggle'),det=c.querySelector('.card-details');
   c.addEventListener('click',e=>{
