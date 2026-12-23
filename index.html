@@ -1,316 +1,1316 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zetaefe Técnicos · v9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Técnicos · ZF Producciones</title>
 <style>
-:root{--navy:#10263f;--bg:#eef3f8;--text:#172033;--muted:#6e7b8d}
 *{box-sizing:border-box}
-body{margin:0;background:#dfe6ee;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text)}
-.phone{max-width:430px;margin:auto;min-height:100vh;background:var(--bg);box-shadow:0 0 30px rgba(0,0,0,.15);display:flex;flex-direction:column}
-.header{background:linear-gradient(180deg,#10263f,#0f2238);color:#fff;padding:20px 16px 15px}
-.topline{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brandwrap{min-width:0;flex:1}
-.brand{font-size:27px;font-weight:850;letter-spacing:-.7px;white-space:nowrap} .brand span{color:#4697ff}
-.header-logo{width:175px;max-width:46%;height:40px;object-fit:contain;object-position:right center;display:block;flex:0 0 auto;align-self:center}
-.sub{opacity:.75;font-size:12px;margin-top:-1px}
-.filters{display:grid;grid-template-columns:1.18fr .82fr;grid-template-rows:auto auto;gap:8px 9px;margin-top:14px;align-items:start}
-.box{background:#fff;color:var(--text);border-radius:14px;padding:9px 10px;box-shadow:0 3px 10px rgba(0,0,0,.12)}
-.weekbox{grid-column:1;grid-row:1 / span 2;display:flex;flex-direction:column;justify-content:center}
-.techbox{grid-column:2;grid-row:1;padding-top:7px;padding-bottom:7px}
-.yearbox{grid-column:2;grid-row:2;padding-top:7px;padding-bottom:7px}
-.label{font-size:10px;color:var(--muted);font-weight:800;letter-spacing:.5px;margin-bottom:4px}
-select,input{width:100%;border:0;outline:0;background:transparent;font:inherit;font-size:13px;font-weight:750;color:var(--text)}
-.weekrow{display:grid;grid-template-columns:34px 1fr 34px;gap:5px;align-items:center}
-.weekrow button{border:0;border-radius:9px;background:#e9eef5;font-size:19px;height:32px;cursor:pointer}
-.range{font-size:11px;font-weight:600;color:#66758a;margin-top:4px}
-.main{padding:13px 11px 12px;flex:1}
-.notice{font-size:11px;color:#6f7e90;margin:0 3px 12px}
-.total{background:#fff;border-radius:13px;padding:7px 10px;margin:0 0 12px;display:flex;justify-content:space-between;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.day{margin-bottom:15px}
-.dayhead{display:flex;justify-content:space-between;align-items:center;padding:3px 4px 7px}
-.dayhead h2{margin:0;font-size:18px} .count{font-size:12px;color:#728094}
-.card{border-radius:15px;padding:13px 12px;margin:8px 0;box-shadow:0 4px 12px rgba(19,35,58,.07);border-left:6px solid rgba(0,0,0,.16);position:relative}
-.card h3{margin:0 0 9px;font-size:15px;line-height:1.25;padding-right:66px}
-.meta{font-size:12px;display:grid;gap:4px}
-.tag{position:absolute;right:9px;top:9px;background:rgba(255,255,255,.72);padding:5px 8px;border-radius:999px;font-size:10px;font-weight:850;max-width:115px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.empty{background:#fff;border-radius:14px;padding:22px 14px;text-align:center;color:#77869a}
-.bottombar{height:56px;background:#fff;border-top:1px solid #dde5ee;box-shadow:0 -2px 10px rgba(0,0,0,.04);flex:0 0 auto}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f4f6f8;color:#0a0c14}
+header{background:#fff;border-bottom:4px solid #0cbae9;padding:14px 16px 12px}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{height:44px;width:auto;max-width:230px}
+.header-text{margin-left:auto;text-align:right}
+.header-text h1{margin:0;font-size:26px;letter-spacing:.02em}
+.updated{margin:2px 0 0;color:#5a6472;font-size:14px}
+.filters{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #dde3e8;padding:10px 16px}
+.filters-inner{max-width:1100px;margin:0 auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.filters select,.filters button{font:inherit;font-size:15px;padding:8px 10px;border:1px solid #c4ccd4;border-radius:999px;background:#fff;color:#0a0c14}
+.filters button{cursor:pointer;font-weight:600}
+.filters button.active{background:#0a0c14;color:#fff;border-color:#0a0c14}
+main{max-width:1100px;margin:0 auto;padding:16px 12px 40px}
+.day{margin:0 0 22px}
+.day-band{margin:0 -12px 12px;padding:10px 12px;color:#fff;text-align:center;font-size:19px;text-transform:capitalize}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #dde3e8;border-radius:14px;padding:14px;box-shadow:0 1px 3px rgba(10,12,20,.06)}
+.card-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
+.time{flex:0 0 auto;color:#fff;font-weight:800;font-size:17px;border-radius:10px;padding:10px 8px;min-width:62px;text-align:center}
+.titles{flex:1;min-width:0}
+.titles h3{margin:0;font-size:18px;line-height:1.25}
+.town{margin:3px 0 0;color:#5a6472;font-size:15px}
+.row{display:flex;gap:10px;padding:7px 0;border-top:1px solid #eef1f4;font-size:15px;line-height:1.4}
+.label{flex:0 0 118px;color:#5a6472;font-weight:700}
+.badge{display:inline-block;border-radius:999px;padding:4px 10px;font-size:13px;font-weight:800;white-space:nowrap}
+.badge-red{background:#e94c3b;color:#fff}
+.badge-green{background:#4eb691;color:#fff}
+.badge-amber{background:#fff3cd;color:#7a5b00;border:1px solid #f2d57e}
+.phone{color:#087ea4;text-decoration:none;font-weight:700}
+.muted{color:#8a94a1}
+.validity{color:#b26a00;font-size:13px;font-weight:700}
+.note-wrap{margin-top:10px}
+.postit-tag{display:inline-block;background:#ffe873;color:#5c4b00;font-weight:800;font-size:13px;border-radius:4px;padding:3px 8px;box-shadow:0 1px 2px rgba(0,0,0,.18);transform:rotate(-1deg)}
+.note{margin-top:6px;background:#fff6a8;color:#3d3400;border-radius:4px;padding:12px;font-size:15px;line-height:1.45;box-shadow:0 2px 5px rgba(0,0,0,.15);white-space:pre-wrap}
+.empty{display:none;text-align:center;color:#5a6472;padding:40px 10px;font-size:17px}
+footer{text-align:center;color:#8a94a1;font-size:13px;padding:0 16px 28px}
+@media (max-width:640px){
+ .logo{height:34px;max-width:170px}
+ .header-text h1{font-size:21px}
+ .updated{font-size:12.5px}
+ .filters{padding:8px 8px}
+ .filters-inner{flex-wrap:nowrap;overflow-x:auto;gap:6px;-webkit-overflow-scrolling:touch}
+ .filters select,.filters button{font-size:11.5px;padding:7px 5px;flex:0 0 auto}
+ #tech{width:96px} #day{width:76px}
+ main{padding:12px 10px 32px}
+ .day-band{margin:0 -10px 10px;font-size:17px}
+ .cards{grid-template-columns:1fr}
+ .label{flex-basis:104px}
+}
 </style>
 </head>
 <body>
-<div class="phone">
-  <header class="header">
-    <div class="topline">
-      <div class="brandwrap">
-        <div class="brand"><span>Técnicos</span></div>
-        <div class="sub">Planificación semanal</div>
-      </div>
-      <img class="header-logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAaoAAABzCAYAAADJyUalAAABN2lDQ1BBZG9iZSBSR0IgKDE5OTgpAAAokZWPv0rDUBSHvxtFxaFWCOLgcCdRUGzVwYxJW4ogWKtDkq1JQ5ViEm6uf/oQjm4dXNx9AidHwUHxCXwDxamDQ4QMBYvf9J3fORzOAaNi152GUYbzWKt205Gu58vZF2aYAoBOmKV2q3UAECdxxBjf7wiA10277jTG+38yH6ZKAyNguxtlIYgK0L/SqQYxBMygn2oQD4CpTto1EE9AqZf7G1AKcv8ASsr1fBBfgNlzPR+MOcAMcl8BTB1da4Bakg7UWe9Uy6plWdLuJkEkjweZjs4zuR+HiUoT1dFRF8jvA2AxH2w3HblWtay99X/+PRHX82Vun0cIQCw9F1lBeKEuf1UYO5PrYsdwGQ7vYXpUZLs3cLcBC7dFtlqF8hY8Dn8AwMZP/fNTP8gAAAAJcEhZcwAACxMAAAsTAQCanBgAAAbQaVRYdFhNTDpjb20uYWRvYmUueG1wAAAAAAA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA2LjAtYzAwNiA3OS4xNjQ3NTMsIDIwMjEvMDIvMTUtMTE6NTI6MTMgICAgICAgICI+IDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+IDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0RXZ0PSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VFdmVudCMiIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIiB4bXA6Q3JlYXRvclRvb2w9IkFkb2JlIFBob3Rvc2hvcCAyMi4zIChNYWNpbnRvc2gpIiB4bXA6Q3JlYXRlRGF0ZT0iMjAyNi0xMC0wNlQxNDowMTowNCswMjowMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNi0xMC0wNlQxNDowMTowNCswMjowMCIgeG1wOk1vZGlmeURhdGU9IjIwMjYtMTAtMDZUMTQ6MDE6MDQrMDI6MDAiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MGE4NWU4OGQtYjhmYi00MDMwLTliNDctYzQ1NWFmYjQ1NDYzIiB4bXBNTTpEb2N1bWVudElEPSJhZG9iZTpkb2NpZDpwaG90b3Nob3A6YWRlM2NjMmQtNDdhMS1mYjQ0LWFiNzYtNGMwZDdjYzZmODA4IiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6NzlkODAzNGUtOWRlYi00ZTllLTg4MTAtNGJiOGFiOTYyYzIzIiBwaG90b3Nob3A6Q29sb3JNb2RlPSIzIiBwaG90b3Nob3A6SUNDUHJvZmlsZT0iQWRvYmUgUkdCICgxOTk4KSIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciPiA8eG1wTU06SGlzdG9yeT4gPHJkZjpTZXE+IDxyZGY6bGkgc3RFdnQ6YWN0aW9uPSJjcmVhdGVkIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOjc5ZDgwMzRlLTlkZWItNGU5ZS04ODEwLTRiYjhhYjk2MmMyMyIgc3RFdnQ6d2hlbj0iMjAyNi0xMC0wNlQxNDowMTowNCswMjowMCIgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWRvYmUgUGhvdG9zaG9wIDIyLjMgKE1hY2ludG9zaCkiLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249InNhdmVkIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOjBhODVlODhkLWI4ZmItNDAzMC05YjQ3LWM0NTVhZmI0NTQ2MyIgc3RFdnQ6d2hlbj0iMjAyNi0xMC0wNlQxNDowMTowNCswMjowMCIgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWRvYmUgUGhvdG9zaG9wIDIyLjMgKE1hY2ludG9zaCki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" alt="Zetaefe Producciones">
-    </div>
-    <div class="filters">
-      <div class="box weekbox">
-        <div class="label">SEMANA</div>
-        <div class="weekrow">
-          <button id="prev">‹</button>
-          <select id="week"></select>
-          <button id="next">›</button>
-        </div>
-        <div class="range" id="range"></div>
-      </div>
-      <div class="box techbox">
-        <div class="label">TÉCNICO</div>
-        <select id="tech"></select>
-      </div>
-      <div class="box yearbox">
-        <div class="label">AÑO</div>
-        <input id="year" type="number" min="2026" max="2030" value="2026">
-      </div>
-    </div>
-  </header>
+<header><div class="header-inner"><svg class="logo" role="img" aria-label="ZF Producciones" id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780.79 168.72">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #0a0c14;
+      }
 
-  <main class="main">
-    <div class="total"><span id="selLabel">TODOS</span><strong id="total">0 eventos</strong></div>
-    <div id="agenda"></div>
-</main>
+      .cls-1, .cls-3, .cls-4, .cls-5, .cls-6 {
+        stroke-width: 0px;
+      }
 
-  <div class="bottombar"></div>
-</div>
+      .cls-2 {
+        fill-rule: evenodd;
+        stroke: #040305;
+        stroke-width: 1.92px;
+      }
 
+      .cls-3 {
+        fill: #e94c3b;
+      }
+
+      .cls-7 {
+        isolation: isolate;
+      }
+
+      .cls-4 {
+        fill: #0cbae9;
+      }
+
+      .cls-5 {
+        fill: #4eb691;
+      }
+
+      .cls-6 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <g>
+      <g id="Logo_Letras" data-name="Logo Letras">
+        <path id="Rectángulo_1" data-name="Rectángulo 1" class="cls-2" d="M271.39.96h508.44v166.81h-508.44V.96Z"/>
+        <g id="Producciones" class="cls-7">
+          <path class="cls-6" d="M300.78,46.78v-24.87h62.02v12.57l-34.41,41.03h17.49v-12.1h16.83v24.58h-62.49v-12.29l34.41-41.32h-17.87v12.39h-15.98Z"/>
+          <path class="cls-6" d="M367.72,21.91h57.01v20.89h-16.36v-8.41h-15.13v13.05h17.96v12.57h-17.96v15.41h15.13v-8.79h16.36v21.37h-57.01v-12.57h5.96v-41.03h-5.96v-12.48Z"/>
+          <path class="cls-6" d="M491.95,21.91v24.58h-13.9v-12.1h-7.94v41.03h7.85v12.57h-35.17v-12.57h7.75v-41.03h-8.13v12.1h-13.9v-24.58h63.44Z"/>
+          <path class="cls-6" d="M569.76,88h-37.91v-12.38h8.98l-1.99-6.43h-19.38l-1.99,6.43h7.37v12.38h-30.06v-12.38h6.43l12.76-41.5h-3.88v-12.2h36.3l16.73,53.7h6.62v12.38ZM522.96,57.84h12.39l-6.24-20.42-6.15,20.42Z"/>
+          <path class="cls-6" d="M573.54,21.91h57.01v20.89h-16.36v-8.41h-15.13v13.05h17.96v12.57h-17.96v15.41h15.13v-8.79h16.36v21.37h-57.01v-12.57h5.96v-41.03h-5.96v-12.48Z"/>
+          <path class="cls-6" d="M635.27,21.91h56.54v20.89h-16.73v-8.41h-14.28v16.45h17.96v12.57h-17.96v12.01h9.64v12.57h-35.17v-12.57h5.86v-41.03h-5.86v-12.48Z"/>
+          <path class="cls-6" d="M695.59,21.91h57.01v20.89h-16.36v-8.41h-15.13v13.05h17.96v12.57h-17.96v15.41h15.13v-8.79h16.36v21.37h-57.01v-12.57h5.96v-41.03h-5.96v-12.48Z"/>
+        </g>
+        <g id="Zetaefe">
+          <path class="cls-6" d="M312.22,97.5c4.22,0,7.27,1.16,9.16,3.47,1.88,2.32,2.82,5.51,2.82,9.57v6.41c0,4.27-1,7.49-3.01,9.65-2.01,2.16-5.15,3.24-9.42,3.24h-5.26v21.06h-5.95v-53.41h11.67ZM311.76,124.51c2.24,0,3.89-.55,4.96-1.64,1.07-1.09,1.6-2.94,1.6-5.53v-7.09c0-2.44-.47-4.27-1.41-5.49-.94-1.22-2.51-1.83-4.69-1.83h-5.72v21.59h5.26Z"/>
+          <path class="cls-6" d="M352.2,97.5c4.22,0,7.26,1.04,9.12,3.13,1.86,2.09,2.78,5.11,2.78,9.08v4.35c0,2.95-.53,5.34-1.6,7.17-1.07,1.83-2.75,3.1-5.03,3.81,2.44.71,4.17,2.02,5.19,3.93,1.02,1.91,1.53,4.31,1.53,7.21v8.32c0,1.17.05,2.3.15,3.39.1,1.09.41,2.1.92,3.01h-6.03c-.36-.76-.61-1.59-.76-2.48-.15-.89-.23-2.22-.23-4.01v-8.39c0-3-.68-5.07-2.02-6.22-1.35-1.14-3.27-1.72-5.76-1.72h-4.2v22.81h-5.95v-53.41h11.9ZM350.67,122.68c2.39,0,4.25-.5,5.57-1.49,1.32-.99,1.98-2.94,1.98-5.84v-5.11c0-2.44-.47-4.27-1.41-5.49-.94-1.22-2.53-1.83-4.77-1.83h-5.8v19.76h4.42Z"/>
+          <path class="cls-6" d="M381.11,110.39c0-4.12,1-7.39,3.01-9.8,2.01-2.42,5.07-3.62,9.19-3.62s7.2,1.21,9.23,3.62c2.03,2.42,3.05,5.68,3.05,9.8v27.62c0,4.07-1.02,7.32-3.05,9.77-2.03,2.44-5.11,3.66-9.23,3.66s-7.18-1.22-9.19-3.66c-2.01-2.44-3.01-5.7-3.01-9.77v-27.62ZM386.99,138.32c0,2.44.52,4.34,1.56,5.68,1.04,1.35,2.63,2.02,4.77,2.02s3.79-.67,4.81-2.02c1.02-1.35,1.53-3.24,1.53-5.68v-28.23c0-2.44-.51-4.34-1.53-5.68-1.02-1.35-2.62-2.02-4.81-2.02s-3.73.67-4.77,2.02c-1.04,1.35-1.56,3.24-1.56,5.68v28.23Z"/>
+          <path class="cls-6" d="M434.98,97.5c4.17,0,7.23,1.18,9.19,3.55,1.96,2.37,2.94,5.61,2.94,9.73v26.93c0,4.12-.98,7.35-2.94,9.69-1.96,2.34-5.02,3.51-9.19,3.51h-12.51v-53.41h12.51ZM434.9,145.49c2.14,0,3.72-.65,4.77-1.95,1.04-1.3,1.56-3.17,1.56-5.61v-27.47c0-2.44-.52-4.31-1.56-5.61-1.04-1.3-2.66-1.95-4.84-1.95h-6.41v42.57h6.49Z"/>
+          <path class="cls-6" d="M469.54,138.32c0,2.44.5,4.34,1.49,5.68.99,1.35,2.58,2.02,4.77,2.02s3.7-.67,4.69-2.02c.99-1.35,1.49-3.24,1.49-5.68v-40.82h5.57v40.51c0,4.07-.97,7.34-2.9,9.8-1.93,2.47-4.96,3.7-9.08,3.7s-7.07-1.23-9-3.7c-1.93-2.47-2.9-5.73-2.9-9.8v-40.51h5.88v40.82Z"/>
+          <path class="cls-6" d="M516.15,96.97c4.12,0,7.16,1.22,9.12,3.66,1.96,2.44,2.94,5.7,2.94,9.77v4.81h-5.64v-5.11c0-2.44-.5-4.34-1.49-5.68-.99-1.35-2.58-2.02-4.77-2.02s-3.71.67-4.73,2.02c-1.02,1.35-1.53,3.24-1.53,5.68v28.23c0,2.44.51,4.34,1.53,5.68,1.02,1.35,2.59,2.02,4.73,2.02s3.78-.67,4.77-2.02c.99-1.35,1.49-3.24,1.49-5.68v-6.94h5.64v6.64c0,4.07-.98,7.32-2.94,9.77-1.96,2.44-5,3.66-9.12,3.66s-7.08-1.22-9.04-3.66c-1.96-2.44-2.94-5.7-2.94-9.77v-27.62c0-2.03.24-3.88.73-5.53.48-1.65,1.22-3.06,2.21-4.23.99-1.17,2.24-2.07,3.74-2.71,1.5-.64,3.27-.95,5.3-.95Z"/>
+          <path class="cls-6" d="M556.36,96.97c4.12,0,7.16,1.22,9.12,3.66s2.94,5.7,2.94,9.77v4.81h-5.64v-5.11c0-2.44-.5-4.34-1.49-5.68-.99-1.35-2.58-2.02-4.77-2.02s-3.71.67-4.73,2.02c-1.02,1.35-1.53,3.24-1.53,5.68v28.23c0,2.44.51,4.34,1.53,5.68,1.02,1.35,2.59,2.02,4.73,2.02s3.78-.67,4.77-2.02c.99-1.35,1.49-3.24,1.49-5.68v-6.94h5.64v6.64c0,4.07-.98,7.32-2.94,9.77-1.96,2.44-5,3.66-9.12,3.66s-7.08-1.22-9.04-3.66c-1.96-2.44-2.94-5.7-2.94-9.77v-27.62c0-2.03.24-3.88.73-5.53.48-1.65,1.22-3.06,2.21-4.23.99-1.17,2.24-2.07,3.74-2.71,1.5-.64,3.27-.95,5.3-.95Z"/>
+          <path class="cls-6" d="M590.99,97.5v53.41h-5.95v-53.41h5.95Z"/>
+          <path class="cls-6" d="M607.85,110.39c0-4.12,1-7.39,3.01-9.8,2.01-2.42,5.07-3.62,9.19-3.62s7.2,1.21,9.23,3.62c2.03,2.42,3.05,5.68,3.05,9.8v27.62c0,4.07-1.02,7.32-3.05,9.77-2.03,2.44-5.11,3.66-9.23,3.66s-7.18-1.22-9.19-3.66c-2.01-2.44-3.01-5.7-3.01-9.77v-27.62ZM613.73,138.32c0,2.44.52,4.34,1.56,5.68,1.04,1.35,2.63,2.02,4.77,2.02s3.79-.67,4.81-2.02c1.02-1.35,1.53-3.24,1.53-5.68v-28.23c0-2.44-.51-4.34-1.53-5.68-1.02-1.35-2.62-2.02-4.81-2.02s-3.73.67-4.77,2.02c-1.04,1.35-1.56,3.24-1.56,5.68v28.23Z"/>
+          <path class="cls-6" d="M654.47,150.91h-5.34v-53.41h7.55l12.36,38.6v-38.6h5.26v53.41h-6.18l-13.66-43.18v43.18Z"/>
+          <path class="cls-6" d="M710.62,121.15v5.34h-13.05v19h16.02v5.42h-21.97v-53.41h21.97v5.42h-16.02v18.23h13.05Z"/>
+          <path class="cls-6" d="M741.52,96.97c4.07,0,7.07,1.21,9,3.62,1.93,2.42,2.9,5.66,2.9,9.73v1.45h-5.64v-1.76c0-2.44-.48-4.32-1.45-5.65-.97-1.32-2.52-1.98-4.65-1.98s-3.69.66-4.65,1.98c-.97,1.32-1.45,3.18-1.45,5.57,0,1.98.44,3.71,1.34,5.19.89,1.48,2,2.84,3.32,4.08,1.32,1.25,2.76,2.47,4.31,3.66,1.55,1.2,2.99,2.51,4.31,3.93,1.32,1.42,2.43,3.04,3.32,4.84.89,1.81,1.34,3.96,1.34,6.45,0,4.07-.98,7.31-2.94,9.73-1.96,2.42-5,3.62-9.12,3.62s-7.15-1.21-9.08-3.62c-1.93-2.42-2.9-5.66-2.9-9.73v-3.05h5.57v3.36c0,2.44.51,4.32,1.53,5.64,1.02,1.32,2.6,1.98,4.73,1.98s3.71-.66,4.73-1.98c1.02-1.32,1.53-3.2,1.53-5.64,0-1.98-.44-3.7-1.33-5.15-.89-1.45-2-2.8-3.32-4.04-1.32-1.25-2.75-2.47-4.27-3.66-1.53-1.19-2.95-2.5-4.27-3.93-1.32-1.42-2.43-3.04-3.32-4.84-.89-1.81-1.33-3.95-1.33-6.45,0-4.12.96-7.37,2.9-9.77,1.93-2.39,4.91-3.59,8.93-3.59Z"/>
+        </g>
+      </g>
+      <g>
+        <path class="cls-5" d="M104.39,167.09c6.11-.92,12.26-2.58,18.23-4.91,2.65-1.03,5.25-1.88,5.78-1.88s2.11.5,3.49,1.11c3.68,1.63,11.23,3.97,16.35,5.08,5.71,1.23,19.95,1.69,26.64.86,9.52-1.18,20.57-4.67,29.19-9.22,10-5.27,20.95-15.05,27.85-24.87,3.94-5.61,4.23-6.42,8.49-6.42,6.94,0,12.93-4.96,15.31-12.53,1.02-3.24,1.09-3.44,1.09-31.64,0-26.57-.14-28.56-.97-31.83-1.67-6.58-4.78-8.31-14.96-8.86-5.15-.28-5.13-1.06-8.19-5.5-3.79-5.51-11.55-13.63-17.12-17.96-12.65-9.8-27.56-15.63-44.1-17.25-11.66-1.14-26.63,1.1-37.74,5.66-2.49,1.02-4.99,1.86-5.54,1.86s-2.19-.52-3.63-1.16C113.22,2.62,98.19.1,86.28,1.22c-26.34,2.47-47.71,14.53-62.45,35.24-1.56,2.19-3.07,4.14-3.35,4.33-.28.19-2.53,1.16-5.02,1.18-7.98.05-13.53,2.37-14.94,7.49C.09,51.05-.07,58.93.03,82.9c.14,31.66.54,32.53,2.11,35.01,3.8,6,6.98,8.19,14.35,9,2.31.26,4.13,1.26,4.42,1.59.3.33,2.42,3.02,4.72,5.99,9.23,11.92,17.37,18.89,28.68,24.56,7.84,3.93,16.32,6.62,25.24,8,5.78.9,18.99.92,24.84.03Z"/>
+        <path class="cls-1" d="M99.08,126.17c4.32-1.92,8.61-7.08,11.4-13.7.68-1.61,2.35-6.12,3.72-10.03,3.89-11.12,7.27-18.95,8.92-20.71,2.48-2.63,6.81-2.79,9.71-.35,1.89,1.59,3.2,4.49,7.45,16.53,5.78,16.32,8.31,21.49,12.28,25.08,4.49,4.06.86,3.73,44.46,4,21.28.13,40.57.08,42.85-.11,8.71-.71,13.77-4.97,16.11-13.55.74-2.7.82-5.8.81-30.67,0-24.49-.1-28.08-.82-31.2-.44-1.94-1.23-4.22-1.75-5.07-1.16-1.91-4.66-3.59-8.89-4.27-4.37-.7-231.44-.69-235.25.01-5.02.93-8.54,3.62-9.57,7.33-.32,1.15-.49,12.54-.49,32.61q0,30.84,1.23,33.92c2.61,6.51,7.68,10.15,15.23,10.92,2.17.22,21.14.36,42.17.32,37.57-.08,38.27-.1,40.42-1.06Z"/>
+        <rect class="cls-4" x="13.7" y="51.05" width="87.53" height="61.74" rx="12.9" ry="12.9"/>
+        <rect class="cls-3" x="155.24" y="51.05" width="87.53" height="61.74" rx="12.9" ry="12.9"/>
+      </g>
+    </g>
+  </g>
+</svg>
+<div class="header-text"><h1>Técnicos</h1><p class="updated">Actualizado a 23 de diciembre de 2026 a las 09:58</p></div>
+</div></header>
+<div class="filters"><div class="filters-inner">
+<select id="tech" aria-label="Todos los técnicos"><option value="">Todos los técnicos</option><option value="Bernardo">Bernardo</option><option value="Escudero (Samuel de apoyo)">Escudero (Samuel de apoyo)</option><option value="Guillermo">Guillermo</option><option value="Jose Juan">Jose Juan</option><option value="Luisma">Luisma</option><option value="Nuevo técnico de Diego">Nuevo técnico de Diego</option><option value="Oscar">Oscar</option><option value="Propio">Propio</option><option value="Propio de Pier">Propio de Pier</option><option value="Samuel">Samuel</option><option value="Sergio">Sergio</option></select>
+<button type="button" data-filter="todas" class="active">Todas</button>
+<button type="button" data-filter="sin-tecnico">Sin técnico</button>
+<button type="button" data-filter="sin-confirmar">Sin confirmar</button>
+<select id="day" aria-label="Ver días"><option value="">Ver días</option><option value="2026-12-26">sábado 26 dic</option><option value="2026-12-27">domingo 27 dic</option><option value="2026-12-28">lunes 28 dic</option><option value="2026-12-29">martes 29 dic</option><option value="2026-12-30">miércoles 30 dic</option><option value="2026-12-31">jueves 31 dic</option><option value="2027-01-02">sábado 2 ene</option><option value="2027-01-03">domingo 3 ene</option><option value="2027-01-04">lunes 4 ene</option><option value="2027-01-05">martes 5 ene</option><option value="2027-01-06">miércoles 6 ene</option><option value="2027-01-08">viernes 8 ene</option><option value="2027-01-09">sábado 9 ene</option><option value="2027-01-10">domingo 10 ene</option><option value="2027-01-12">martes 12 ene</option><option value="2027-01-15">viernes 15 ene</option><option value="2027-01-16">sábado 16 ene</option><option value="2027-01-17">domingo 17 ene</option><option value="2027-01-22">viernes 22 ene</option><option value="2027-01-23">sábado 23 ene</option><option value="2027-01-24">domingo 24 ene</option><option value="2027-01-29">viernes 29 ene</option><option value="2027-01-30">sábado 30 ene</option><option value="2027-01-31">domingo 31 ene</option><option value="2027-02-05">viernes 5 feb</option><option value="2027-02-06">sábado 6 feb</option><option value="2027-02-07">domingo 7 feb</option><option value="2027-02-12">viernes 12 feb</option><option value="2027-02-13">sábado 13 feb</option><option value="2027-02-14">domingo 14 feb</option><option value="2027-02-19">viernes 19 feb</option><option value="2027-02-20">sábado 20 feb</option><option value="2027-02-21">domingo 21 feb</option><option value="2027-02-23">martes 23 feb</option><option value="2027-02-25">jueves 25 feb</option><option value="2027-02-26">viernes 26 feb</option><option value="2027-02-27">sábado 27 feb</option><option value="2027-02-28">domingo 28 feb</option><option value="2027-03-05">viernes 5 mar</option><option value="2027-03-06">sábado 6 mar</option><option value="2027-03-07">domingo 7 mar</option><option value="2027-03-12">viernes 12 mar</option><option value="2027-03-13">sábado 13 mar</option><option value="2027-03-14">domingo 14 mar</option><option value="2027-03-18">jueves 18 mar</option><option value="2027-03-19">viernes 19 mar</option><option value="2027-03-20">sábado 20 mar</option><option value="2027-03-21">domingo 21 mar</option></select>
+</div></div>
+<main id="board"><section class="day" data-date="2026-12-26">
+<h2 class="day-band" style="background:#0cbae9">sábado 26 de diciembre de 2026</h2>
+<div class="cards"><article class="card" data-date="2026-12-26" data-technician="Sergio" data-state="confirmado">
+  <div class="card-head"><span class="time" style="background:#0cbae9">12:30</span>
+  <div class="titles"><h3>IMAGILUSION PRINCESAS</h3><p class="town">SAN JUAN</p></div><span class="badge badge-green">Confirmado</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio Antonio Gil</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Carlos<br><a class="phone" href="tel:633274051">633 27 40 51</a></span></div>
+  <div class="note-wrap"><span class="postit-tag">Hay nota</span><div class="note">He avisado que quiero hojas hoy</div></div>
+</article><article class="card" data-date="2026-12-26" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">18:00</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">ELDA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>AUDITORIO ADOC JOSÉ AMAT JOVER</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Centralita ADOC<br><a class="phone" href="tel:965383025">965 38 30 25</a></span></div>
+  
+</article><article class="card" data-date="2026-12-26" data-technician="Samuel" data-state="confirmado">
+  <div class="card-head"><span class="time" style="background:#0cbae9">19:00</span>
+  <div class="titles"><h3>EL GRINCH (ODIO LA NAVIDAD)</h3><p class="town">ORIHUELA</p></div><span class="badge badge-green">Confirmado</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Circo Atanasio Díe Marín</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Samuel</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Daniel (Sonotec)<br><a class="phone" href="tel:697102626">697 10 26 26</a></span></div>
+  
+</article><article class="card" data-date="2026-12-26" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">21:00</span>
+  <div class="titles"><h3>EL LOCO SHOW</h3><p class="town">FUENTE ÁLAMO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Carpa municipal</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Fran (Sonido Domenech)<br><a class="phone" href="tel:695405690">695 40 56 90</a></span></div>
+  
+</article><article class="card" data-date="2026-12-26" data-technician="Oscar" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>MAGIA DESDE EL FUTURO</h3><p class="town">MONTESINOS</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Oscar</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Javier (técnico de Cultura)<br><a class="phone" href="tel:649138063">649 13 80 63</a></span></div>
+  
+</article></div></section><section class="day" data-date="2026-12-27">
+<h2 class="day-band" style="background:#4eb691">domingo 27 de diciembre de 2026</h2>
+<div class="cards"><article class="card" data-date="2026-12-27" data-technician="Bernardo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>CAPERUCITA Y FEROZ</h3><p class="town">Arganda Del Rey</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio Montserrat Caballé</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Bernardo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Miguel Ángel<br><a class="phone" href="tel:918711344">918 71 13 44 · ext. 5800</a></span></div>
+  
+</article><article class="card" data-date="2026-12-27" data-technician="Samuel" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>GALA DE MAGIA</h3><p class="town">ALICANTE</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Corfú</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Samuel</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Rafael<br><a class="phone" href="tel:681004591">681 00 45 91</a></span></div>
+  
+</article><article class="card" data-date="2026-12-27" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">BENIEL</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Pujarte</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Jorge (Soundbas)<br><a class="phone" href="tel:667799633">667 799 633</a></span></div>
+  
+</article><article class="card" data-date="2026-12-27" data-technician="Propio de Pier" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">ALCOBENDAS</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Auditorio Ciudad de Alcobendas</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Propio de Pier</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>José Antonio Torres<br><a class="phone" href="tel:916597735">91 659 77 35 · ext. 2629</a></span></div>
+  
+</article></div></section><section class="day" data-date="2026-12-28">
+<h2 class="day-band" style="background:#e94c3b">lunes 28 de diciembre de 2026</h2>
+<div class="cards"><article class="card" data-date="2026-12-28" data-technician="Samuel" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">17:30</span>
+  <div class="titles"><h3>DOS PAYASOS CON MUCHA MAGIA</h3><p class="town">FUENLABRADA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>teatro Josep Carreras de Fuenlabrada</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Samuel</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Isabel (coordinación)<br><a class="phone" href="tel:625013334">625 01 33 34</a></span></div>
+  
+</article><article class="card" data-date="2026-12-28" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">18:00</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">HONDON DE LOS FRAILES</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Auditorio</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Juan<br><a class="phone" href="tel:680861288">680 861 288</a></span></div>
+  
+</article><article class="card" data-date="2026-12-28" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">18:00</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">ONIL</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio ADOC</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2026-12-28" data-technician="Propio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>CÁROL TOMÁS EGB</h3><p class="town">IRÚN</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Irun Zuzenean aretoa</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Propio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2026-12-29">
+<h2 class="day-band" style="background:#0cbae9">martes 29 de diciembre de 2026</h2>
+<div class="cards"><article class="card" data-date="2026-12-29" data-technician="Jose Juan" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">17:00</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">ALMORADI</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Cortés</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Jose Juan</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Rubén<br><a class="phone" href="tel:637869786">637 86 97 86</a></span></div>
+  
+</article><article class="card" data-date="2026-12-29" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">19:00</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">SEVILLA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Ibercaja Auditorio Cartuja</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2026-12-29" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>IMAGILUSION PRINCESAS</h3><p class="town">ALMASSORA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro de Almassora</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Rukatansky<br><a class="phone" href="tel:619750979">619 75 09 79</a></span></div>
+  
+</article></div></section><section class="day" data-date="2026-12-30">
+<h2 class="day-band" style="background:#4eb691">miércoles 30 de diciembre de 2026</h2>
+<div class="cards"><article class="card" data-date="2026-12-30" data-technician="Guillermo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">EL EJIDO</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Auditorio de El Ejido</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Guillermo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2026-12-30" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">FUENLABRADA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Plaza de la Constitución</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Isabel (coordinación)<br><a class="phone" href="tel:625013334">625 01 33 34</a></span></div>
+  
+</article><article class="card" data-date="2026-12-30" data-technician="Bernardo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>EL PEQUEÑO MUNDO DE MUSICA</h3><p class="town">FORTUNA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Bernardo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2026-12-31">
+<h2 class="day-band" style="background:#e94c3b">jueves 31 de diciembre de 2026</h2>
+<div class="cards"><article class="card" data-date="2026-12-31" data-technician="Samuel" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">11:30</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">BAZA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Calle</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Samuel</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-02">
+<h2 class="day-band" style="background:#0cbae9">sábado 2 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-02" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">17:00</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">ALMORADI</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Cortés</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Rubén<br><a class="phone" href="tel:637869786">637 86 97 86</a></span></div>
+  
+</article><article class="card" data-date="2027-01-02" data-technician="Propio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">19:00</span>
+  <div class="titles"><h3>CÁROL TOMAS EGB</h3><p class="town">MÉLIDA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio Trinquete</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Propio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-02" data-technician="Escudero (Samuel de apoyo)" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">19:30</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">ALBATERA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Casa de la Cultura Miguel Hernández</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Escudero (Samuel de apoyo)</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-02" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">20:30</span>
+  <div class="titles"><h3>ARYEL ALTAMAR</h3><p class="town">ALGUAZAS</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro de Alguazas</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Alonso<br><a class="phone" href="tel:657403983">657 40 39 83</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-03">
+<h2 class="day-band" style="background:#4eb691">domingo 3 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-03" data-technician="Guillermo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">CALLOSA DEL SEGURA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Reina Sofia</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Guillermo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Severo <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:663172284">663 17 22 84</a></span></div>
+  
+</article><article class="card" data-date="2027-01-03" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:00</span>
+  <div class="titles"><h3>ARYEL ALTAMAR</h3><p class="town">SAX</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio de Sax</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Sergio <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:697291559">697 29 15 59</a></span></div>
+  
+</article><article class="card" data-date="2027-01-03" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:00</span>
+  <div class="titles"><h3>DOS PAYASOS CON MUCHA MAGIA</h3><p class="town">PEDROÑERAS</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio Municipal</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Antonio<br><a class="phone" href="tel:604477197">604 47 71 97</a></span></div>
+  
+</article><article class="card" data-date="2027-01-03" data-technician="Nuevo técnico de Diego" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:00</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">RIBAFORADA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Casa de Cultura de Ribaforada</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Nuevo técnico de Diego</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-03" data-technician="Propio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:30</span>
+  <div class="titles"><h3>CÁROL TOMÁS EGB</h3><p class="town">ALFARP</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>L&#x27;auditori Municipal d&#x27;Alfarp</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Propio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-03" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">20:00</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">SAN VICENTE DE RASPEIG</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Carretero<br><a class="phone" href="tel:699823657">699 82 36 57</a></span></div>
+  
+</article><article class="card" data-date="2027-01-03" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>GALA DE MAGIA</h3><p class="town">ALMORADI</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Rubén<br><a class="phone" href="tel:637869786">637 86 97 86</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-04">
+<h2 class="day-band" style="background:#e94c3b">lunes 4 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-04" data-technician="Guillermo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">18:00</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">ONDA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Guillermo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-04" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>EL LOCO SHOW</h3><p class="town">HUÉNEJA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>TEATRO WANIYA</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-04" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>IMAGILUSION PRINCESAS</h3><p class="town">Arganda Del Rey</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Miguel Ángel<br><a class="phone" href="tel:918711344">918 71 13 44 · ext. 5800</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-05">
+<h2 class="day-band" style="background:#0cbae9">martes 5 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-05" data-technician="Guillermo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">19:00</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">QUINTANAR</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Guillermo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-06">
+<h2 class="day-band" style="background:#4eb691">miércoles 6 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-06" data-technician="Guillermo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:00</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">(Montealagre del Castillo)</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Guillermo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-08">
+<h2 class="day-band" style="background:#e94c3b">viernes 8 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-08" data-technician="Luisma" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">CORDOBA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Luisma</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Raúl <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:663795662">663 79 56 62</a></span></div>
+  
+</article><article class="card" data-date="2027-01-08" data-technician="Propio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>Pijama para seis</h3><p class="town">Molina de Segura</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Propio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-08" data-technician="Propio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>SUPER ZOE</h3><p class="town">BULLAS</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Propio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-09">
+<h2 class="day-band" style="background:#0cbae9">sábado 9 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-09" data-technician="Guillermo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">VITORIA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Guillermo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-09" data-technician="Luisma" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">SEVILLA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Luisma</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-09" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>GALA DE MAGIA</h3><p class="town">SAN JUAN DE ALICANTE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Carlos<br><a class="phone" href="tel:633274051">633 27 40 51</a></span></div>
+  
+</article><article class="card" data-date="2027-01-09" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>IMAGILUSION PRINCESAS</h3><p class="town">SANTANDER</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Chuchi <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:633318803">633 31 88 03</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-10">
+<h2 class="day-band" style="background:#4eb691">domingo 10 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-10" data-technician="Guillermo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">12:30</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">AMURRIO (Álava)</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Amurrio Antzokia</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Guillermo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Teje<br><a class="phone" href="tel:685755924">685 75 59 24</a></span></div>
+  
+</article><article class="card" data-date="2027-01-10" data-technician="Luisma" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">MARTOS</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Luisma</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-10" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>IMAGILUSION PRINCESAS</h3><p class="town">VALLADOLID</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-12">
+<h2 class="day-band" style="background:#e94c3b">martes 12 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-12" data-technician="Luisma" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">20:30</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">ALGUAZAS</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro de Alguazas</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Luisma</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Alonso<br><a class="phone" href="tel:657403983">657 40 39 83</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-15">
+<h2 class="day-band" style="background:#0cbae9">viernes 15 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-15" data-technician="Luisma" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#0cbae9">20:00</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">LOGROÑO</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio Municipal de Logroño</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Luisma</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-15" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>Perdido en los 80</h3><p class="town">Basauri</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-16">
+<h2 class="day-band" style="background:#4eb691">sábado 16 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-16" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:00</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">MADRID</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Sofía</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Pablo<br><a class="phone" href="tel:636096295">636 09 62 95 · ext. Añadio Victoria el 22 dic</a></span></div>
+  
+</article><article class="card" data-date="2027-01-16" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">20:00</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">ABANILLA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio Municipal de Abanilla</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-16" data-technician="Bernardo" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>EL PEQUEÑO MUNDO DE LA MÚSICA</h3><p class="town">NOVELDA</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><strong>Bernardo</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-17">
+<h2 class="day-band" style="background:#e94c3b">domingo 17 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-17" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>ARYEL ALTAMAR</h3><p class="town">MURCIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>CC Thader <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:619865403">619 86 54 03</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-22">
+<h2 class="day-band" style="background:#0cbae9">viernes 22 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-22" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>ARYEL ALTAMAR</h3><p class="town">TORRE PACHECO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Miguel Serrano<br><a class="phone" href="tel:609633538">609 63 35 38</a></span></div>
+  
+</article><article class="card" data-date="2027-01-22" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">ALMASSORA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Casa de la Cultura</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-22" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">MOLINS DE REI</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-23">
+<h2 class="day-band" style="background:#4eb691">sábado 23 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-23" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">20:00</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">ALICANTE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Corfú , Av. Isla de Corfú, 5</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Rafael<br><a class="phone" href="tel:681004591">681 00 45 91</a></span></div>
+  
+</article><article class="card" data-date="2027-01-23" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">22:00</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">ALCOY</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Plazeta</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-23" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">BARCELONA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-24">
+<h2 class="day-band" style="background:#e94c3b">domingo 24 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-24" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">19:00</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">LOGROÑO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio Municipal Logroño</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-24" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>IMAGILUSION PRINCESAS</h3><p class="town">LOGROÑO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-29">
+<h2 class="day-band" style="background:#0cbae9">viernes 29 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-29" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">22:00</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">VALENCIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Plazeta</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Lis <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:613412748">613 41 27 48</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-30">
+<h2 class="day-band" style="background:#4eb691">sábado 30 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-30" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">ARGANDA DEL REY</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Casablanca Café Teatro</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-01-31">
+<h2 class="day-band" style="background:#e94c3b">domingo 31 de enero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-01-31" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">12:30</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">VALLADOLID</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>TEATRO CERVANTES VALLADOLID</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-31" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">17:00</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">VALLADOLID</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>TEATRO CERVANTES VALLADOLID</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-31" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">18:00</span>
+  <div class="titles"><h3>UN  GENIO CON MUCHA MAGIA</h3><p class="town">OVIEDO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Espacio Nazaret</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-31" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>GALA DE MAGIA</h3><p class="town">ELCHE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Lonja</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-31" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>MENÚ CERRADO</h3><p class="town">CALLOSA D&#x27;EN SARRÍA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-01-31" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">VELEZ RUBIO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Óvalo Velez Rubio</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Pedro <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:620889512">620 88 95 12</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-05">
+<h2 class="day-band" style="background:#0cbae9">viernes 5 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-05" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">20:30</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">MATARÓ</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatre Foment Mataroní</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-06">
+<h2 class="day-band" style="background:#4eb691">sábado 6 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">17:30</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">VITORIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">ALICANTE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Principal de Alicante</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Pedro <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:679392033">679 39 20 33</a></span></div>
+  
+</article><article class="card" data-date="2027-02-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:30</span>
+  <div class="titles"><h3>ARYEL ALTAMAR HIPNOSIS</h3><p class="town">ALCALA DE HENARES</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>ESPACIO CULTURAL ALCALÁ</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">21:30</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">SANT FELIU DE LLOBREGAT</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatre El Centre</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>CÁROL TOMÁS EGB</h3><p class="town">BRUSELAS</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Théâtre l&#x27;Improviste</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DOS PAYASOS CON MUCHA MAGIA</h3><p class="town">NOVELDA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">BOGOTÁ</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Astor Plaza</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">BOGOTÁ</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Astor Plaza</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-07">
+<h2 class="day-band" style="background:#e94c3b">domingo 7 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">12:30</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">LOGROÑO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">18:00</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">ELCHE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Lonja</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">MEDELLÍN</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Centro de Eventos El Tesoro</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-12">
+<h2 class="day-band" style="background:#0cbae9">viernes 12 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-12" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">TORRE PACHECO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Miguel Serrano<br><a class="phone" href="tel:609633538">609 63 35 38</a></span></div>
+  
+</article><article class="card" data-date="2027-02-12" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>MIÉRCOLES ADDAMS</h3><p class="town">MUTXAMEL</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-13">
+<h2 class="day-band" style="background:#4eb691">sábado 13 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-13" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">20:00</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">MÓSTOLES</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Villa de Móstoles</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-13" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">LIMA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Mario Vargas Llosa</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-13" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">CARTAGENA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Centro Cultural Ramón Alonso Luzzy</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-13" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">LIMA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Mario Vargas Llosa</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-14">
+<h2 class="day-band" style="background:#e94c3b">domingo 14 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-14" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">19:00</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">ARGANDA DEL REY</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Casablanca</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-14" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">SANCHINARRO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-19">
+<h2 class="day-band" style="background:#0cbae9">viernes 19 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-19" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>CARÓL TOMÁS EGB</h3><p class="town">ALBATERA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Casa de Cultura Miguel Hernández</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-19" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">IBI</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-20">
+<h2 class="day-band" style="background:#4eb691">sábado 20 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-20" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:00</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">LA NUCIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditori La Nucia</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-20" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>CARÓL TOMÁS EGB</h3><p class="town">NOVELDA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-20" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">QUITO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro San Gabriel</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-20" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">REAL DE GANDÍA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Manuel <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:636784591">636 78 45 91</a></span></div>
+  
+</article><article class="card" data-date="2027-02-20" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">VALLADOLID</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-21">
+<h2 class="day-band" style="background:#e94c3b">domingo 21 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-21" data-technician="Sergio" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">12:30</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">JAÉN</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Infanta Leonor</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Sergio</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-21" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">19:00</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">VALENCIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Plazeta</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Lis <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:613412748">613 41 27 48</a></span></div>
+  
+</article><article class="card" data-date="2027-02-21" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">19:30</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">ALICANTE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Corfú</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Rafael<br><a class="phone" href="tel:681004591">681 00 45 91</a></span></div>
+  
+</article><article class="card" data-date="2027-02-21" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>DOS PAYASOS CON MUCHA MAGIA</h3><p class="town">TORREVIEJA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Walter <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:627174832">627 17 48 32</a></span></div>
+  
+</article><article class="card" data-date="2027-02-21" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">CUENCA (ECUADOR)</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Carlos Cueva Tamariz</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-21" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">BARCELONA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-21" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>MAGIA DESDE EL FUTURO</h3><p class="town">ELCHE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Gran Teatro</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-23">
+<h2 class="day-band" style="background:#0cbae9">martes 23 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-23" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">VILLARREAL ✏️ a lápiz</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-25">
+<h2 class="day-band" style="background:#4eb691">jueves 25 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-25" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>CÁROL TOMÁS EGB</h3><p class="town">PETRER</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Cervantes</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Pedro<br><a class="phone" href="tel:606395808">606 39 58 08</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-26">
+<h2 class="day-band" style="background:#e94c3b">viernes 26 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-26" data-technician="Samuel" data-state="sin-confirmar">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">AMURRIO</p></div><span class="badge badge-amber">Sin confirmar</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Amurrio Antzokia</span></div>
+  <div class="row"><span class="label">Técnico</span><span><strong>Samuel</strong></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Teje<br><a class="phone" href="tel:685755924">685 75 59 24</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-27">
+<h2 class="day-band" style="background:#0cbae9">sábado 27 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-27" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">18:00</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">ABANILLA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio Municipal de Abanilla</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-27" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">20:30</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">ALCALA DE HENARES</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>ESPACIO CULTURAL ALCALÁ</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-27" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">ASPE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Alfonso <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:661837247">661 83 72 47</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-02-28">
+<h2 class="day-band" style="background:#4eb691">domingo 28 de febrero de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-02-28" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">12:30</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">ALICANTE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Aulas Fundación Alicante</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-28" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>CÁROL TOMÁS EGB</h3><p class="town">ALCOY</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Plazeta</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-28" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>DOS PAYASOS CON MUCHA MAGIA</h3><p class="town">ARGANDA DEL REY</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditorio Montserrat Caballé</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Miguel Ángel<br><a class="phone" href="tel:918711344">918 71 13 44 · ext. 5800</a></span></div>
+  
+</article><article class="card" data-date="2027-02-28" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">MURCIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Aulas Fundación Murcia</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-28" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:30</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">MOSTOLES</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Del Bosque</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-02-28" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">TRUI TEATRE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Trui Teatre</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-05">
+<h2 class="day-band" style="background:#e94c3b">viernes 5 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-05" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">18:00</span>
+  <div class="titles"><h3>CÁROL TOMÁS EGB</h3><p class="town">VALENCIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Plazeta</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Lis <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:613412748">613 41 27 48</a></span></div>
+  
+</article><article class="card" data-date="2027-03-05" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">20:00</span>
+  <div class="titles"><h3>EL BRUJO</h3><p class="town">ALICANTE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Principal Alicante</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Pedro <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:679392033">679 39 20 33</a></span></div>
+  
+</article><article class="card" data-date="2027-03-05" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">20:30</span>
+  <div class="titles"><h3>PERDIDOS EN LOS 80</h3><p class="town">LEON</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro San Francisco</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-05" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">21:00</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">JAÉN</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Infanta Leonor</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-05" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">HARO (LA RIOJA)</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-06">
+<h2 class="day-band" style="background:#0cbae9">sábado 6 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">19:00</span>
+  <div class="titles"><h3>IMAGILUSION PRINCESAS</h3><p class="town">TORRE PACHECO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Centro de Artes Escénicas de Torre Pacheco</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Miguel Serrano<br><a class="phone" href="tel:609633538">609 63 35 38</a></span></div>
+  
+</article><article class="card" data-date="2027-03-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">19:00</span>
+  <div class="titles"><h3>MAGO ORBIT</h3><p class="town">ALICANTE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Principal Alicante</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Pedro <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:679392033">679 39 20 33</a></span></div>
+  
+</article><article class="card" data-date="2027-03-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>BEATRIZ RICO</h3><p class="town">CREVILLENTE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>CÁROL TOMÁS EGB</h3><p class="town">ASPE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Alfonso <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:661837247">661 83 72 47</a></span></div>
+  
+</article><article class="card" data-date="2027-03-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">VALLADOLID</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-06" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">BERIAIN</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-07">
+<h2 class="day-band" style="background:#4eb691">domingo 7 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">12:00</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">VALENCIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Rambleta</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">18:00</span>
+  <div class="titles"><h3>MAGO KARLUS</h3><p class="town">ALICANTE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Principal Alicante</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Pedro <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:679392033">679 39 20 33</a></span></div>
+  
+</article><article class="card" data-date="2027-03-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>AUTÉNTICOS 90</h3><p class="town">ELCHE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Sala la Llotja</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>María Jesús <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:661272556">661 27 25 56</a></span></div>
+  
+</article><article class="card" data-date="2027-03-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">CARTAGENA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Centro Cultural Ramón Alonso Luzzy</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">MADRID</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Pablo<br><a class="phone" href="tel:636096295">636 09 62 95 · ext. Añadio Victoria el 22 dic</a></span></div>
+  
+</article><article class="card" data-date="2027-03-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">VALENCIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Plazeta</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Lis <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:613412748">613 41 27 48</a></span></div>
+  
+</article><article class="card" data-date="2027-03-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>IMAGILUSION</h3><p class="town">VALENCIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Plazeta</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Lis <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:613412748">613 41 27 48</a></span></div>
+  
+</article><article class="card" data-date="2027-03-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">VITORIA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-07" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">SAGUNTO</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Casa Municipal de Cultura del Puerto de Sagunto</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-12">
+<h2 class="day-band" style="background:#e94c3b">viernes 12 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-12" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">21:00</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">LINARES</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Principal de Linares</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-12" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>CÁROL TOMÁS EGB</h3><p class="town">MUSKIZ</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-12" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">ALBATERA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Casa de Cultura Miguel Hernández</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-13">
+<h2 class="day-band" style="background:#0cbae9">sábado 13 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-13" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">19:00</span>
+  <div class="titles"><h3>UN GENIO CON MUCHA MAGIA</h3><p class="town">ALCOY</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>La Plazeta</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-13" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>CÁROL TOMÁS EGB</h3><p class="town">GERNIKA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-13" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">ALCALÁ LA REAL</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Antonio</span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-14">
+<h2 class="day-band" style="background:#4eb691">domingo 14 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-14" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:00</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">IBI</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-14" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">19:00</span>
+  <div class="titles"><h3>MAGIC SHOW</h3><p class="town">ORIHUELA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-14" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>EL RARO DE LOS 90</h3><p class="town">BARCELONA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article><article class="card" data-date="2027-03-14" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>IMAGILUSION PRINCESAS</h3><p class="town">REAL DE GANDÍA</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Manuel <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:636784591">636 78 45 91</a></span></div>
+  
+</article><article class="card" data-date="2027-03-14" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>SUPER ZOE</h3><p class="town">ASPE</p></div><span class="badge badge-red">Sin técnico</span></div>
+  
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Alfonso <span class="validity">(confirmar vigencia)</span><br><a class="phone" href="tel:661837247">661 83 72 47</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-18">
+<h2 class="day-band" style="background:#e94c3b">jueves 18 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-18" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">—</span>
+  <div class="titles"><h3>LOS 2000</h3><p class="town">PETRER</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Cervantes</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span>Pedro<br><a class="phone" href="tel:606395808">606 39 58 08</a></span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-19">
+<h2 class="day-band" style="background:#0cbae9">viernes 19 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-19" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#0cbae9">—</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">CERDANYOLA DEL VALLÈS</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatre Ateneu</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-20">
+<h2 class="day-band" style="background:#4eb691">sábado 20 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-20" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#4eb691">—</span>
+  <div class="titles"><h3>PERDIDO EN LOS 80</h3><p class="town">LLORET DE MAR</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Auditori Gran Casino Costa Brava</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><section class="day" data-date="2027-03-21">
+<h2 class="day-band" style="background:#e94c3b">domingo 21 de marzo de 2027</h2>
+<div class="cards"><article class="card" data-date="2027-03-21" data-technician="" data-state="sin-tecnico">
+  <div class="card-head"><span class="time" style="background:#e94c3b">11:30</span>
+  <div class="titles"><h3>DREAMING BUBBLES</h3><p class="town">MILÁN</p></div><span class="badge badge-red">Sin técnico</span></div>
+  <div class="row"><span class="label">Recinto</span><span>Teatro Martinitt</span></div>
+  <div class="row"><span class="label">Técnico</span><span><span class="badge badge-red">sin técnico</span></span></div>
+  <div class="row"><span class="label">Técnico de sala</span><span class="muted">Sin contacto de sala</span></div>
+  
+</article></div></section><p class="empty" id="empty">No hay actuaciones con ese filtro.</p></main>
+<footer>ZF Producciones · Técnicos</footer>
 <script>
-const events=[
-{"title":"LA CASITA DE CHOCOLATE - ZARAGOZA","date":"2026-12-21","venue":"Plaza Mayor de San José, Zaragoza","time":"17:30","tech":"Bernardo"},
-{"title":"DOS PAYASOS CON MUCHA MAGIA - ALMORADÍ","date":"2026-12-22","venue":"Teatro Cortés","time":"17:00","tech":"Samuel"},
-{"title":"LA CASITA DE CHOCOLATE - ZARAGOZA (ACTUR)","date":"2026-12-22","venue":"C/ Pablo Iglesias 5, Actur, Zaragoza","time":"17:30","tech":"Bernardo"},
-{"title":"UN GENIO CON MUCHA MAGIA - ELDA","date":"2026-12-26","venue":"AUDITORIO ADOC JOSÉ AMAT JOVER","time":"18:00","tech":"avisado guillermo"},
-{"title":"MAGIA DESDE EL FUTURO - MONTESINOS","date":"2026-12-26","venue":"","time":"","tech":"Oscar"},
-{"title":"EL LOCO SHOW - FUENTE ÁLAMO","date":"2026-12-26","venue":"Carpa municipal","time":"19:00","tech":""},
-{"title":"IMAGILUSION PRINCESAS- SAN JUAN","date":"2026-12-26","venue":"Auditorio Antonio Gil","time":"12:30","tech":"Sergio"},
-{"title":"EL GRINCH (ODIO LA NAVIDAD) - ORIHUELA","date":"2026-12-26","venue":"","time":"","tech":"Samuel"},
-{"title":"IMAGILUSION - BENIEL","date":"2026-12-27","venue":"Teatro Pujarte","time":"18:00","tech":"Sergio"},
-{"title":"CAPERUCITA Y FEROZ - Arganda Del Rey","date":"2026-12-27","venue":"Auditorio Montserrat Caballé","time":"18:00","tech":"Bernardo"},
-{"title":"DREAMING BUBBLES - ALCOBENDAS","date":"2026-12-27","venue":"Teatro Auditorio Ciudad de Alcobendas","time":"","tech":"Propio de Pier"},
-{"title":"GALA DE MAGIA - ALICANTE","date":"2026-12-27","venue":"Teatro Corfú","time":"18:00","tech":"Samuel"},
-{"title":"UN GENIO CON MUCHA MAGIA - ONIL","date":"2026-12-28","venue":"Auditorio ADOC","time":"18:00","tech":"Dario? o Oscar"},
-{"title":"CÁROL TOMÁS EGB- IRÚN","date":"2026-12-28","venue":"Irun Zuzenean aretoa","time":"","tech":"Propio"},
-{"title":"DOS PAYASOS CON MUCHA MAGIA - FUENLABRADA","date":"2026-12-28","venue":"teatro Josep Carreras de Fuenlabrada","time":"18:00","tech":"Samuel"},
-{"title":"IMAGILUSION - HONDON DE LOS FRAILES","date":"2026-12-28","venue":"Teatro Auditorio","time":"18:00","tech":"Sergio"},
-{"title":"IMAGILUSION PRINCESAS - ALMASSORA","date":"2026-12-29","venue":"Teatro de Almassora","time":"","tech":"Sergio"},
-{"title":"DREAMING BUBBLES - SEVILLA","date":"2026-12-29","venue":"Ibercaja Auditorio Cartuja","time":"19:00","tech":""},
-{"title":"UN GENIO CON MUCHA MAGIA - ALMORADI","date":"2026-12-29","venue":"Teatro Cortés","time":"17:00","tech":"Jose Juan"},
-{"title":"IMAGILUSION - FUENLABRADA","date":"2026-12-30","venue":"Plaza de la Constitución","time":"18:00","tech":"Sergio"},
-{"title":"DREAMING BUBBLES - EL EJIDO","date":"2026-12-30","venue":"Teatro Auditorio de El Ejido","time":"18:00","tech":"Guillermo"},
-{"title":"EL PEQUEÑO MUNDO DE MUSICA - FORTUNA","date":"2026-12-30","venue":"","time":"","tech":"Bernardo"},
-{"title":"UN GENIO CON MUCHA MAGIA - BAZA","date":"2026-12-31","venue":"Calle","time":"11:30","tech":"Samuel"},
-{"title":"IMAGILUSION - ALMORADI","date":"2027-01-02","venue":"Teatro Cortés","time":"17:00","tech":"Sergio"},
-{"title":"PERDIDO EN LOS 80 - ALBATERA","date":"2027-01-02","venue":"Casa de la Cultura Miguel Hernández","time":"19:30","tech":"Escudero (Samuel de apoyo)"},
-{"title":"CÁROL TOMAS EGB - MÉLIDA","date":"2027-01-02","venue":"Auditorio Trinquete","time":"19:00","tech":"Propio"},
-{"title":"ARYEL ALTAMAR - ALGUAZAS","date":"2027-01-02","venue":"Teatro de Alguazas","time":"20:30","tech":""},
-{"title":"PERDIDO EN LOS 80 - RIBAFORADA","date":"2027-01-03","venue":"Casa de Cultura de Ribaforada","time":"19:00","tech":"Nuevo técnico de Diego"},
-{"title":"CÁROL TOMÁS EGB - ALFARP","date":"2027-01-03","venue":"L'auditori Municipal d'Alfarp","time":"19:30","tech":"Propio"},
-{"title":"ARYEL ALTAMAR - SAX","date":"2027-01-03","venue":"Auditorio de Sax","time":"19:00","tech":""},
-{"title":"DREAMING BUBBLES - CALLOSA DEL SEGURA","date":"2027-01-03","venue":"Teatro Reina Sofia","time":"18:00","tech":"Guillermo"},
-{"title":"IMAGILUSION - SAN VICENTE DE RASPEIG","date":"2027-01-03","venue":"SAN VICENTE DE RASPEIG","time":"20:00","tech":"Sergio"},
-{"title":"DOS PAYASOS CON MUCHA MAGIA - PEDROÑERAS","date":"2027-01-03","venue":"Auditorio Municipal","time":"19:00","tech":""},
-{"title":"GALA DE MAGIA - ALMORADI","date":"2027-01-03","venue":"","time":"","tech":""},
-{"title":"DOS PAYASOS CON MUCHA MAGIA - HÚEJAR","date":"2027-01-04","venue":"Auditorio","time":"","tech":""},
-{"title":"DREAMING BUBBLES - ONDA","date":"2027-01-04","venue":"","time":"18:00","tech":"Guillermo"},
-{"title":"IMAGILUSION PRINCESAS - Arganda Del Rey","date":"2027-01-04","venue":"","time":"","tech":"Sergio"},
-{"title":"DREAMING BUBBLES - QUINTANAR","date":"2027-01-05","venue":"","time":"19:00","tech":"Guillermo"},
-{"title":"DREAMING BUBBLES -  (Montealagre del Castillo)","date":"2027-01-06","venue":"","time":"19:00","tech":"Guillermo"},
-{"title":"SUPER ZOE - BULLAS","date":"2027-01-08","venue":"","time":"","tech":"Propio"},
-{"title":"EL RARO DE LOS 90 - CORDOBA","date":"2027-01-08","venue":"","time":"","tech":"Luisma"},
-{"title":"Pijama para seis - Molina del Segura","date":"2027-01-08","venue":"","time":"","tech":"Propio"},
-{"title":"IMAGILUSION PRINCESAS - SANTANDER","date":"2027-01-09","venue":"","time":"","tech":"Sergio"},
-{"title":"DREAMING BUBBLES - VITORIA","date":"2027-01-09","venue":"","time":"","tech":"Guillermo"},
-{"title":"GALA DE MAGIA - SAN JUAN DE ALICANTE","date":"2027-01-09","venue":"","time":"","tech":""},
-{"title":"EL RARO DE LOS 90 - SEVILLA","date":"2027-01-09","venue":"","time":"","tech":"Luisma"},
-{"title":"IMAGILUSION PRINCESAS - VALLADOLID","date":"2027-01-10","venue":"","time":"","tech":"Sergio"},
-{"title":"EL RARO DE LOS 90 - MARTOS","date":"2027-01-10","venue":"","time":"","tech":"Luisma"},
-{"title":"DREAMING BUBBLES - AMURRIO (Álava)","date":"2027-01-10","venue":"Amurrio Antzokia","time":"12:30","tech":"Guillermo"},
-{"title":"EL RARO DE LOS 90 - ALGUAZAS","date":"2027-01-12","venue":"Teatro de Alguazas","time":"20:30","tech":"Luisma"},
-{"title":"Perdido en los 80 - Basauri","date":"2027-01-15","venue":"","time":"","tech":""},
-{"title":"EL RARO DE LOS 90 - LOGROÑO","date":"2027-01-15","venue":"Auditorio Municipal de Logroño","time":"20:00","tech":"Luisma"},
-{"title":"PERDIDO EN LOS 80 - MADRID","date":"2027-01-16","venue":"Teatro Sofía","time":"19:00","tech":""},
-{"title":"LOS 2000 - ABANILLA","date":"2027-01-16","venue":"Auditorio Municipal de Abanilla","time":"20:00","tech":""},
-{"title":"EL PEQUEÑO MUNDO DE LA MÚSICA - NOVELDA","date":"2027-01-16","venue":"","time":"","tech":"Bernardo"},
-{"title":"ARYEL ALTAMAR - MURCIA","date":"2027-01-17","venue":"","time":"","tech":""}
-];
-const rules=[
-  {contains:"???",bg:"#FFD1D1",fg:"#172033"},
-  {contains:"preguntar",bg:"#FFD1D1",fg:"#172033"},
-  {contains:"Guillermo",bg:"#00FFFF",fg:"#172033"},
-  {contains:"Witos",bg:"#FF9900",fg:"#172033"},
-  {contains:"Gines",bg:"#D1FFE0",fg:"#172033"},
-  {contains:"Sergio",bg:"#FFFF00",fg:"#172033"},
-  {contains:"Oscar",bg:"#EAD1FF",fg:"#172033"},
-  {contains:"Luisma",bg:"#FF00FF",fg:"#FFFFFF"},
-  {contains:"Bernardo",bg:"#8C332B",fg:"#FFFFFF"},
-  {contains:"Jose Juan",bg:"#FFB772",fg:"#172033"},
-  {contains:"Samuel",bg:"#6AA84F",fg:"#172033"},
-  {contains:"Shermo",bg:"#9EE5EA",fg:"#172033"},
-  {contains:"Victoria",bg:"#B2C6FF",fg:"#172033"},
-  {contains:"Iban",bg:"#D1E5FF",fg:"#172033"},
-  {contains:"Ruko",bg:"#D1FFE0",fg:"#172033"},
-  {contains:"Dani Sonotec",bg:"#DBD1B7",fg:"#172033"},
-  {contains:"Ruben Soriano",bg:"#C1E5D1",fg:"#172033"},
-  {contains:"Quino",bg:"#EFD1A8",fg:"#172033"},
-  {contains:"Sala",bg:"#DBDBDB",fg:"#172033"},
-  {contains:"Luis ",bg:"#D6C1F2",fg:"#172033"}
-];
-const fallback={bg:"#F4F7FF",fg:"#172033"};
-function norm(s){return (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
-function styleFor(s){const n=norm(s); for(const r of rules) if(n.includes(norm(r.contains))) return r; return fallback;}
-function aliases(t){return {
-  "Ángel Witos":["witos"],"Oscar Mora Sonido":["oscar"],"Ruko Julian":["ruko"],
-  "Dani Sonotec":["dani sonotec","dani"],"Ruben Soriano":["ruben soriano","ruben"],
-  "Quino Músico":["quino"],"LUIS ":["luis "]
-}[t] || [t];}
-
-function relojHora(time) {
-  let horaValida = /^\d{1,2}:\d{2}$/.test((time || "").trim());
-  const hora = horaValida ? time.trim() : "12:00";
-
-  const [h, m] = hora.split(":").map(Number);
-
-  const angMin = m * 6;
-  const angHora = (h % 12) * 30 + m * 0.5;
-
-  return `
-    <span style="
-      display:inline-block;
-      width:24px;
-      height:24px;
-      border:2px solid #2F80ED;
-      border-radius:50%;
-      position:relative;
-      vertical-align:middle;
-      margin-right:6px;
-      background:#EAF2FF;
-      box-shadow:0 1px 3px rgba(0,0,0,.15);
-      font-size:4px;
-      font-weight:800;
-      color:#2F80ED;
-    ">
-
-      <span style="
-        position:absolute;
-        top:1px;
-        left:50%;
-        transform:translateX(-50%);
-      ">12</span>
-
-      <span style="
-        position:absolute;
-        right:1px;
-        top:50%;
-        transform:translateY(-50%);
-      ">3</span>
-
-      <span style="
-        position:absolute;
-        bottom:1px;
-        left:50%;
-        transform:translateX(-50%);
-      ">6</span>
-
-      <span style="
-        position:absolute;
-        left:1px;
-        top:50%;
-        transform:translateY(-50%);
-      ">9</span>
-
-      <span style="
-        position:absolute;
-        width:2px;
-        height:6px;
-        background:#172033;
-        left:50%;
-        bottom:50%;
-        transform-origin:bottom center;
-        transform:translateX(-50%) rotate(${angHora}deg);
-        border-radius:2px;
-        z-index:2;
-      "></span>
-
-      <span style="
-        position:absolute;
-        width:1.5px;
-        height:8px;
-        background:#EB5757;
-        left:50%;
-        bottom:50%;
-        transform-origin:bottom center;
-        transform:translateX(-50%) rotate(${angMin}deg);
-        border-radius:2px;
-        z-index:3;
-      "></span>
-
-      <span style="
-        position:absolute;
-        width:2.5px;
-        height:2.5px;
-        background:#2F80ED;
-        border-radius:50%;
-        left:50%;
-        top:50%;
-        transform:translate(-50%,-50%);
-        z-index:4;
-      "></span>
-
-    </span>`;
+const SHOWS=[{"date": "2026-12-26", "time": "12:30", "show": "IMAGILUSION PRINCESAS", "town": "SAN JUAN", "venue": "Auditorio Antonio Gil", "technician": "Sergio", "state": "confirmado", "note": "He avisado que quiero hojas hoy", "venueTech": {"name": "Carlos", "phone": "633 27 40 51", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-26", "time": "18:00", "show": "UN GENIO CON MUCHA MAGIA", "town": "ELDA", "venue": "AUDITORIO ADOC JOSÉ AMAT JOVER", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Centralita ADOC", "phone": "965 38 30 25", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-26", "time": "19:00", "show": "EL GRINCH (ODIO LA NAVIDAD)", "town": "ORIHUELA", "venue": "Teatro Circo Atanasio Díe Marín", "technician": "Samuel", "state": "confirmado", "note": "", "venueTech": {"name": "Daniel (Sonotec)", "phone": "697 10 26 26", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-26", "time": "21:00", "show": "EL LOCO SHOW", "town": "FUENTE ÁLAMO", "venue": "Carpa municipal", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Fran (Sonido Domenech)", "phone": "695 40 56 90", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-26", "time": "", "show": "MAGIA DESDE EL FUTURO", "town": "MONTESINOS", "venue": "", "technician": "Oscar", "state": "pendiente", "note": "", "venueTech": {"name": "Javier (técnico de Cultura)", "phone": "649 13 80 63", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-27", "time": "18:00", "show": "CAPERUCITA Y FEROZ", "town": "Arganda Del Rey", "venue": "Auditorio Montserrat Caballé", "technician": "Bernardo", "state": "pendiente", "note": "", "venueTech": {"name": "Miguel Ángel", "phone": "918 71 13 44", "extension": "5800", "email": "", "confirmValidity": false}}, {"date": "2026-12-27", "time": "18:00", "show": "GALA DE MAGIA", "town": "ALICANTE", "venue": "Teatro Corfú", "technician": "Samuel", "state": "pendiente", "note": "", "venueTech": {"name": "Rafael", "phone": "681 00 45 91", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-27", "time": "18:00", "show": "IMAGILUSION", "town": "BENIEL", "venue": "Teatro Pujarte", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": {"name": "Jorge (Soundbas)", "phone": "667 799 633", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-27", "time": "", "show": "DREAMING BUBBLES", "town": "ALCOBENDAS", "venue": "Teatro Auditorio Ciudad de Alcobendas", "technician": "Propio de Pier", "state": "pendiente", "note": "", "venueTech": {"name": "José Antonio Torres", "phone": "91 659 77 35", "extension": "2629", "email": "", "confirmValidity": false}}, {"date": "2026-12-28", "time": "17:30", "show": "DOS PAYASOS CON MUCHA MAGIA", "town": "FUENLABRADA", "venue": "teatro Josep Carreras de Fuenlabrada", "technician": "Samuel", "state": "pendiente", "note": "", "venueTech": {"name": "Isabel (coordinación)", "phone": "625 01 33 34", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-28", "time": "18:00", "show": "IMAGILUSION", "town": "HONDON DE LOS FRAILES", "venue": "Teatro Auditorio", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": {"name": "Juan", "phone": "680 861 288", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-28", "time": "18:00", "show": "UN GENIO CON MUCHA MAGIA", "town": "ONIL", "venue": "Auditorio ADOC", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2026-12-28", "time": "", "show": "CÁROL TOMÁS EGB", "town": "IRÚN", "venue": "Irun Zuzenean aretoa", "technician": "Propio", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2026-12-29", "time": "17:00", "show": "UN GENIO CON MUCHA MAGIA", "town": "ALMORADI", "venue": "Teatro Cortés", "technician": "Jose Juan", "state": "pendiente", "note": "", "venueTech": {"name": "Rubén", "phone": "637 86 97 86", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-29", "time": "19:00", "show": "DREAMING BUBBLES", "town": "SEVILLA", "venue": "Ibercaja Auditorio Cartuja", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2026-12-29", "time": "", "show": "IMAGILUSION PRINCESAS", "town": "ALMASSORA", "venue": "Teatro de Almassora", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": {"name": "Rukatansky", "phone": "619 75 09 79", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-30", "time": "18:00", "show": "DREAMING BUBBLES", "town": "EL EJIDO", "venue": "Teatro Auditorio de El Ejido", "technician": "Guillermo", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2026-12-30", "time": "18:00", "show": "IMAGILUSION", "town": "FUENLABRADA", "venue": "Plaza de la Constitución", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": {"name": "Isabel (coordinación)", "phone": "625 01 33 34", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2026-12-30", "time": "", "show": "EL PEQUEÑO MUNDO DE MUSICA", "town": "FORTUNA", "venue": "", "technician": "Bernardo", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2026-12-31", "time": "11:30", "show": "UN GENIO CON MUCHA MAGIA", "town": "BAZA", "venue": "Calle", "technician": "Samuel", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-02", "time": "17:00", "show": "IMAGILUSION", "town": "ALMORADI", "venue": "Teatro Cortés", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": {"name": "Rubén", "phone": "637 86 97 86", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-02", "time": "19:00", "show": "CÁROL TOMAS EGB", "town": "MÉLIDA", "venue": "Auditorio Trinquete", "technician": "Propio", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-02", "time": "19:30", "show": "PERDIDO EN LOS 80", "town": "ALBATERA", "venue": "Casa de la Cultura Miguel Hernández", "technician": "Escudero (Samuel de apoyo)", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-02", "time": "20:30", "show": "ARYEL ALTAMAR", "town": "ALGUAZAS", "venue": "Teatro de Alguazas", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Alonso", "phone": "657 40 39 83", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-03", "time": "18:00", "show": "DREAMING BUBBLES", "town": "CALLOSA DEL SEGURA", "venue": "Teatro Reina Sofia", "technician": "Guillermo", "state": "pendiente", "note": "", "venueTech": {"name": "Severo", "phone": "663 17 22 84", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-01-03", "time": "19:00", "show": "ARYEL ALTAMAR", "town": "SAX", "venue": "Auditorio de Sax", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Sergio", "phone": "697 29 15 59", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-01-03", "time": "19:00", "show": "DOS PAYASOS CON MUCHA MAGIA", "town": "PEDROÑERAS", "venue": "Auditorio Municipal", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Antonio", "phone": "604 47 71 97", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-03", "time": "19:00", "show": "PERDIDO EN LOS 80", "town": "RIBAFORADA", "venue": "Casa de Cultura de Ribaforada", "technician": "Nuevo técnico de Diego", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-03", "time": "19:30", "show": "CÁROL TOMÁS EGB", "town": "ALFARP", "venue": "L'auditori Municipal d'Alfarp", "technician": "Propio", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-03", "time": "20:00", "show": "IMAGILUSION", "town": "SAN VICENTE DE RASPEIG", "venue": "", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": {"name": "Carretero", "phone": "699 82 36 57", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-03", "time": "", "show": "GALA DE MAGIA", "town": "ALMORADI", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Rubén", "phone": "637 86 97 86", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-04", "time": "18:00", "show": "DREAMING BUBBLES", "town": "ONDA", "venue": "", "technician": "Guillermo", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-04", "time": "", "show": "EL LOCO SHOW", "town": "HUÉNEJA", "venue": "TEATRO WANIYA", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-04", "time": "", "show": "IMAGILUSION PRINCESAS", "town": "Arganda Del Rey", "venue": "", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": {"name": "Miguel Ángel", "phone": "918 71 13 44", "extension": "5800", "email": "", "confirmValidity": false}}, {"date": "2027-01-05", "time": "19:00", "show": "DREAMING BUBBLES", "town": "QUINTANAR", "venue": "", "technician": "Guillermo", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-06", "time": "19:00", "show": "DREAMING BUBBLES", "town": "(Montealagre del Castillo)", "venue": "", "technician": "Guillermo", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-08", "time": "", "show": "EL RARO DE LOS 90", "town": "CORDOBA", "venue": "", "technician": "Luisma", "state": "pendiente", "note": "", "venueTech": {"name": "Raúl", "phone": "663 79 56 62", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-01-08", "time": "", "show": "Pijama para seis", "town": "Molina de Segura", "venue": "", "technician": "Propio", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-08", "time": "", "show": "SUPER ZOE", "town": "BULLAS", "venue": "", "technician": "Propio", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-09", "time": "", "show": "DREAMING BUBBLES", "town": "VITORIA", "venue": "", "technician": "Guillermo", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-09", "time": "", "show": "EL RARO DE LOS 90", "town": "SEVILLA", "venue": "", "technician": "Luisma", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-09", "time": "", "show": "GALA DE MAGIA", "town": "SAN JUAN DE ALICANTE", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Carlos", "phone": "633 27 40 51", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-09", "time": "", "show": "IMAGILUSION PRINCESAS", "town": "SANTANDER", "venue": "", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": {"name": "Chuchi", "phone": "633 31 88 03", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-01-10", "time": "12:30", "show": "DREAMING BUBBLES", "town": "AMURRIO (Álava)", "venue": "Amurrio Antzokia", "technician": "Guillermo", "state": "pendiente", "note": "", "venueTech": {"name": "Teje", "phone": "685 75 59 24", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-10", "time": "", "show": "EL RARO DE LOS 90", "town": "MARTOS", "venue": "", "technician": "Luisma", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-10", "time": "", "show": "IMAGILUSION PRINCESAS", "town": "VALLADOLID", "venue": "", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-12", "time": "20:30", "show": "EL RARO DE LOS 90", "town": "ALGUAZAS", "venue": "Teatro de Alguazas", "technician": "Luisma", "state": "pendiente", "note": "", "venueTech": {"name": "Alonso", "phone": "657 40 39 83", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-15", "time": "20:00", "show": "EL RARO DE LOS 90", "town": "LOGROÑO", "venue": "Auditorio Municipal de Logroño", "technician": "Luisma", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-15", "time": "", "show": "Perdido en los 80", "town": "Basauri", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-16", "time": "19:00", "show": "PERDIDO EN LOS 80", "town": "MADRID", "venue": "Teatro Sofía", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Pablo", "phone": "636 09 62 95", "extension": "Añadio Victoria el 22 dic", "email": "", "confirmValidity": false}}, {"date": "2027-01-16", "time": "20:00", "show": "LOS 2000", "town": "ABANILLA", "venue": "Auditorio Municipal de Abanilla", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-16", "time": "", "show": "EL PEQUEÑO MUNDO DE LA MÚSICA", "town": "NOVELDA", "venue": "", "technician": "Bernardo", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-17", "time": "", "show": "ARYEL ALTAMAR", "town": "MURCIA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "CC Thader", "phone": "619 86 54 03", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-01-22", "time": "", "show": "ARYEL ALTAMAR", "town": "TORRE PACHECO", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Miguel Serrano", "phone": "609 63 35 38", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-22", "time": "", "show": "LOS 2000", "town": "ALMASSORA", "venue": "Casa de la Cultura", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-22", "time": "", "show": "PERDIDO EN LOS 80", "town": "MOLINS DE REI", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-23", "time": "20:00", "show": "PERDIDO EN LOS 80", "town": "ALICANTE", "venue": "Teatro Corfú , Av. Isla de Corfú, 5", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Rafael", "phone": "681 00 45 91", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-01-23", "time": "22:00", "show": "LOS 2000", "town": "ALCOY", "venue": "La Plazeta", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-23", "time": "", "show": "EL RARO DE LOS 90", "town": "BARCELONA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-24", "time": "19:00", "show": "PERDIDO EN LOS 80", "town": "LOGROÑO", "venue": "Auditorio Municipal Logroño", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-24", "time": "", "show": "IMAGILUSION PRINCESAS", "town": "LOGROÑO", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-29", "time": "22:00", "show": "LOS 2000", "town": "VALENCIA", "venue": "La Plazeta", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Lis", "phone": "613 41 27 48", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-01-30", "time": "", "show": "EL RARO DE LOS 90", "town": "ARGANDA DEL REY", "venue": "Casablanca Café Teatro", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-31", "time": "12:30", "show": "IMAGILUSION", "town": "VALLADOLID", "venue": "TEATRO CERVANTES VALLADOLID", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-31", "time": "17:00", "show": "IMAGILUSION", "town": "VALLADOLID", "venue": "TEATRO CERVANTES VALLADOLID", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-31", "time": "18:00", "show": "UN  GENIO CON MUCHA MAGIA", "town": "OVIEDO", "venue": "Espacio Nazaret", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-31", "time": "", "show": "GALA DE MAGIA", "town": "ELCHE", "venue": "La Lonja", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-31", "time": "", "show": "MENÚ CERRADO", "town": "CALLOSA D'EN SARRÍA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-01-31", "time": "", "show": "PERDIDO EN LOS 80", "town": "VELEZ RUBIO", "venue": "Teatro Óvalo Velez Rubio", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Pedro", "phone": "620 88 95 12", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-02-05", "time": "20:30", "show": "PERDIDO EN LOS 80", "town": "MATARÓ", "venue": "Teatre Foment Mataroní", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-06", "time": "17:30", "show": "UN GENIO CON MUCHA MAGIA", "town": "VITORIA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-06", "time": "18:00", "show": "IMAGILUSION", "town": "ALICANTE", "venue": "Teatro Principal de Alicante", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Pedro", "phone": "679 39 20 33", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-02-06", "time": "19:30", "show": "ARYEL ALTAMAR HIPNOSIS", "town": "ALCALA DE HENARES", "venue": "ESPACIO CULTURAL ALCALÁ", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-06", "time": "21:30", "show": "PERDIDO EN LOS 80", "town": "SANT FELIU DE LLOBREGAT", "venue": "Teatre El Centre", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-06", "time": "", "show": "CÁROL TOMÁS EGB", "town": "BRUSELAS", "venue": "Théâtre l'Improviste", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-06", "time": "", "show": "DOS PAYASOS CON MUCHA MAGIA", "town": "NOVELDA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-06", "time": "", "show": "DREAMING BUBBLES", "town": "BOGOTÁ", "venue": "Teatro Astor Plaza", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-06", "time": "", "show": "DREAMING BUBBLES", "town": "BOGOTÁ", "venue": "Teatro Astor Plaza", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-07", "time": "12:30", "show": "UN GENIO CON MUCHA MAGIA", "town": "LOGROÑO", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-07", "time": "18:00", "show": "IMAGILUSION", "town": "ELCHE", "venue": "La Lonja", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-07", "time": "", "show": "DREAMING BUBBLES", "town": "MEDELLÍN", "venue": "Centro de Eventos El Tesoro", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-12", "time": "", "show": "EL RARO DE LOS 90", "town": "TORRE PACHECO", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Miguel Serrano", "phone": "609 63 35 38", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-02-12", "time": "", "show": "MIÉRCOLES ADDAMS", "town": "MUTXAMEL", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-13", "time": "20:00", "show": "PERDIDO EN LOS 80", "town": "MÓSTOLES", "venue": "Teatro Villa de Móstoles", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-13", "time": "", "show": "DREAMING BUBBLES", "town": "LIMA", "venue": "Teatro Mario Vargas Llosa", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-13", "time": "", "show": "DREAMING BUBBLES", "town": "CARTAGENA", "venue": "Centro Cultural Ramón Alonso Luzzy", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-13", "time": "", "show": "DREAMING BUBBLES", "town": "LIMA", "venue": "Teatro Mario Vargas Llosa", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-14", "time": "19:00", "show": "PERDIDO EN LOS 80", "town": "ARGANDA DEL REY", "venue": "Teatro Casablanca", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-14", "time": "", "show": "UN GENIO CON MUCHA MAGIA", "town": "SANCHINARRO", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-19", "time": "", "show": "CARÓL TOMÁS EGB", "town": "ALBATERA", "venue": "Casa de Cultura Miguel Hernández", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-19", "time": "", "show": "PERDIDO EN LOS 80", "town": "IBI", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-20", "time": "19:00", "show": "EL RARO DE LOS 90", "town": "LA NUCIA", "venue": "Auditori La Nucia", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-20", "time": "", "show": "CARÓL TOMÁS EGB", "town": "NOVELDA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-20", "time": "", "show": "DREAMING BUBBLES", "town": "QUITO", "venue": "Teatro San Gabriel", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-20", "time": "", "show": "LOS 2000", "town": "REAL DE GANDÍA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Manuel", "phone": "636 78 45 91", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-02-20", "time": "", "show": "PERDIDO EN LOS 80", "town": "VALLADOLID", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-21", "time": "12:30", "show": "IMAGILUSION", "town": "JAÉN", "venue": "Teatro Infanta Leonor", "technician": "Sergio", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-21", "time": "19:00", "show": "UN GENIO CON MUCHA MAGIA", "town": "VALENCIA", "venue": "La Plazeta", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Lis", "phone": "613 41 27 48", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-02-21", "time": "19:30", "show": "LOS 2000", "town": "ALICANTE", "venue": "Teatro Corfú", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Rafael", "phone": "681 00 45 91", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-02-21", "time": "", "show": "DOS PAYASOS CON MUCHA MAGIA", "town": "TORREVIEJA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Walter", "phone": "627 17 48 32", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-02-21", "time": "", "show": "DREAMING BUBBLES", "town": "CUENCA (ECUADOR)", "venue": "Teatro Carlos Cueva Tamariz", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-21", "time": "", "show": "EL RARO DE LOS 90", "town": "BARCELONA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-21", "time": "", "show": "MAGIA DESDE EL FUTURO", "town": "ELCHE", "venue": "Gran Teatro", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-23", "time": "", "show": "EL RARO DE LOS 90", "town": "VILLARREAL ✏️ a lápiz", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-25", "time": "", "show": "CÁROL TOMÁS EGB", "town": "PETRER", "venue": "Teatro Cervantes", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Pedro", "phone": "606 39 58 08", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-02-26", "time": "", "show": "LOS 2000", "town": "AMURRIO", "venue": "Amurrio Antzokia", "technician": "Samuel", "state": "pendiente", "note": "", "venueTech": {"name": "Teje", "phone": "685 75 59 24", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-02-27", "time": "18:00", "show": "UN GENIO CON MUCHA MAGIA", "town": "ABANILLA", "venue": "Auditorio Municipal de Abanilla", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-27", "time": "20:30", "show": "EL RARO DE LOS 90", "town": "ALCALA DE HENARES", "venue": "ESPACIO CULTURAL ALCALÁ", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-27", "time": "", "show": "PERDIDO EN LOS 80", "town": "ASPE", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Alfonso", "phone": "661 83 72 47", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-02-28", "time": "12:30", "show": "UN GENIO CON MUCHA MAGIA", "town": "ALICANTE", "venue": "Aulas Fundación Alicante", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-28", "time": "18:00", "show": "CÁROL TOMÁS EGB", "town": "ALCOY", "venue": "La Plazeta", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-28", "time": "18:00", "show": "DOS PAYASOS CON MUCHA MAGIA", "town": "ARGANDA DEL REY", "venue": "Auditorio Montserrat Caballé", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Miguel Ángel", "phone": "918 71 13 44", "extension": "5800", "email": "", "confirmValidity": false}}, {"date": "2027-02-28", "time": "18:00", "show": "IMAGILUSION", "town": "MURCIA", "venue": "Aulas Fundación Murcia", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-28", "time": "19:30", "show": "EL RARO DE LOS 90", "town": "MOSTOLES", "venue": "Teatro Del Bosque", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-02-28", "time": "", "show": "DREAMING BUBBLES", "town": "TRUI TEATRE", "venue": "Trui Teatre", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-05", "time": "18:00", "show": "CÁROL TOMÁS EGB", "town": "VALENCIA", "venue": "La Plazeta", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Lis", "phone": "613 41 27 48", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-05", "time": "20:00", "show": "EL BRUJO", "town": "ALICANTE", "venue": "Teatro Principal Alicante", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Pedro", "phone": "679 39 20 33", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-05", "time": "20:30", "show": "PERDIDOS EN LOS 80", "town": "LEON", "venue": "Teatro San Francisco", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-05", "time": "21:00", "show": "LOS 2000", "town": "JAÉN", "venue": "Teatro Infanta Leonor", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-05", "time": "", "show": "EL RARO DE LOS 90", "town": "HARO (LA RIOJA)", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-06", "time": "19:00", "show": "IMAGILUSION PRINCESAS", "town": "TORRE PACHECO", "venue": "Centro de Artes Escénicas de Torre Pacheco", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Miguel Serrano", "phone": "609 63 35 38", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-03-06", "time": "19:00", "show": "MAGO ORBIT", "town": "ALICANTE", "venue": "Teatro Principal Alicante", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Pedro", "phone": "679 39 20 33", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-06", "time": "", "show": "BEATRIZ RICO", "town": "CREVILLENTE", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-06", "time": "", "show": "CÁROL TOMÁS EGB", "town": "ASPE", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Alfonso", "phone": "661 83 72 47", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-06", "time": "", "show": "EL RARO DE LOS 90", "town": "VALLADOLID", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-06", "time": "", "show": "LOS 2000", "town": "BERIAIN", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-07", "time": "12:00", "show": "DREAMING BUBBLES", "town": "VALENCIA", "venue": "La Rambleta", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-07", "time": "18:00", "show": "MAGO KARLUS", "town": "ALICANTE", "venue": "Teatro Principal Alicante", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Pedro", "phone": "679 39 20 33", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-07", "time": "", "show": "AUTÉNTICOS 90", "town": "ELCHE", "venue": "Sala la Llotja", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "María Jesús", "phone": "661 27 25 56", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-07", "time": "", "show": "DREAMING BUBBLES", "town": "CARTAGENA", "venue": "Centro Cultural Ramón Alonso Luzzy", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-07", "time": "", "show": "DREAMING BUBBLES", "town": "MADRID", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Pablo", "phone": "636 09 62 95", "extension": "Añadio Victoria el 22 dic", "email": "", "confirmValidity": false}}, {"date": "2027-03-07", "time": "", "show": "IMAGILUSION", "town": "VALENCIA", "venue": "La Plazeta", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Lis", "phone": "613 41 27 48", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-07", "time": "", "show": "IMAGILUSION", "town": "VALENCIA", "venue": "La Plazeta", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Lis", "phone": "613 41 27 48", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-07", "time": "", "show": "LOS 2000", "town": "VITORIA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-07", "time": "", "show": "UN GENIO CON MUCHA MAGIA", "town": "SAGUNTO", "venue": "Casa Municipal de Cultura del Puerto de Sagunto", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-12", "time": "21:00", "show": "EL RARO DE LOS 90", "town": "LINARES", "venue": "Teatro Principal de Linares", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-12", "time": "", "show": "CÁROL TOMÁS EGB", "town": "MUSKIZ", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-12", "time": "", "show": "UN GENIO CON MUCHA MAGIA", "town": "ALBATERA", "venue": "Casa de Cultura Miguel Hernández", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-13", "time": "19:00", "show": "UN GENIO CON MUCHA MAGIA", "town": "ALCOY", "venue": "La Plazeta", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-13", "time": "", "show": "CÁROL TOMÁS EGB", "town": "GERNIKA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-13", "time": "", "show": "LOS 2000", "town": "ALCALÁ LA REAL", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Antonio", "phone": "", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-03-14", "time": "19:00", "show": "LOS 2000", "town": "IBI", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-14", "time": "19:00", "show": "MAGIC SHOW", "town": "ORIHUELA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-14", "time": "", "show": "EL RARO DE LOS 90", "town": "BARCELONA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-14", "time": "", "show": "IMAGILUSION PRINCESAS", "town": "REAL DE GANDÍA", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Manuel", "phone": "636 78 45 91", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-14", "time": "", "show": "SUPER ZOE", "town": "ASPE", "venue": "", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Alfonso", "phone": "661 83 72 47", "extension": "", "email": "", "confirmValidity": true}}, {"date": "2027-03-18", "time": "", "show": "LOS 2000", "town": "PETRER", "venue": "Teatro Cervantes", "technician": "", "state": "pendiente", "note": "", "venueTech": {"name": "Pedro", "phone": "606 39 58 08", "extension": "", "email": "", "confirmValidity": false}}, {"date": "2027-03-19", "time": "", "show": "PERDIDO EN LOS 80", "town": "CERDANYOLA DEL VALLÈS", "venue": "Teatre Ateneu", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-20", "time": "", "show": "PERDIDO EN LOS 80", "town": "LLORET DE MAR", "venue": "Auditori Gran Casino Costa Brava", "technician": "", "state": "pendiente", "note": "", "venueTech": null}, {"date": "2027-03-21", "time": "11:30", "show": "DREAMING BUBBLES", "town": "MILÁN", "venue": "Teatro Martinitt", "technician": "", "state": "pendiente", "note": "", "venueTech": null}];
+let mode='todas';
+const tech=document.getElementById('tech'),day=document.getElementById('day'),empty=document.getElementById('empty');
+function apply(){
+ let visible=0;
+ document.querySelectorAll('.card').forEach(c=>{
+  const ok=(!tech.value||c.dataset.technician===tech.value)&&(!day.value||c.dataset.date===day.value)&&(mode==='todas'||c.dataset.state===mode);
+  c.style.display=ok?'':'none'; if(ok)visible++;
+ });
+ document.querySelectorAll('.day').forEach(s=>{
+  s.style.display=[...s.querySelectorAll('.card')].some(c=>c.style.display!=='none')?'':'none';
+ });
+ empty.style.display=visible?'none':'block';
 }
-
-
-
-    
-function matchTech(selected,text){ if(selected==="TODOS") return true; return aliases(selected).some(k=>norm(text).includes(norm(k))); }
-function isoWeekData(d){ const x=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())); const day=x.getUTCDay()||7; x.setUTCDate(x.getUTCDate()+4-day); const ys=new Date(Date.UTC(x.getUTCFullYear(),0,1)); const week=Math.ceil((((x-ys)/86400000)+1)/7); return {year:x.getUTCFullYear(),week}; }
-function mondayOfWeek(year,week){ const jan4=new Date(Date.UTC(year,0,4)); const day=jan4.getUTCDay()||7; const mon=new Date(jan4); mon.setUTCDate(jan4.getUTCDate()-day+1+(week-1)*7); return mon; }
-function fmtDate(d){return d.toLocaleDateString("es-ES",{day:"2-digit",month:"short",timeZone:"UTC"})}
-function dayTitle(d){return d.toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"short",timeZone:"UTC"}).replace(/^./,c=>c.toUpperCase())}
-
-const wsel=document.getElementById("week"), tsel=document.getElementById("tech"), year=document.getElementById("year");
-for(let i=1;i<=53;i++){const o=document.createElement("option");o.value=i;o.textContent="Semana "+String(i).padStart(2,"0");wsel.appendChild(o)}
-const techs=["TODOS","BERNARDO","JOSE JUAN","LUISMA","SAMUEL","SERGIO","GUILLERMO","OSCAR","GINES","WITOS"];
-
-function normText(s){
-  return (s||"")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g,"")
-    .toUpperCase()
-    .trim();
-}
-
-function eventMatchesTech(eventTech, selectedTech){
-  if(selectedTech==="TODOS") return true;
-  return normText(eventTech).includes(normText(selectedTech));
-}
-techs.forEach(t=>{const o=document.createElement("option");o.value=t;o.textContent=t.trim();tsel.appendChild(o)})
-
-const semanaActual = isoWeekData(new Date());
-wsel.value = String(semanaActual.week);
-year.value = String(semanaActual.year);
-tsel.value = "TODOS";
-
-function render(){
-  const w=+wsel.value, y=+year.value, tech=tsel.value;
-  const mon=mondayOfWeek(y,w), sun=new Date(mon); sun.setUTCDate(mon.getUTCDate()+6);
-  document.getElementById("range").textContent=fmtDate(mon)+" — "+fmtDate(sun);
-  document.getElementById("selLabel").textContent=tech.trim();
-  const filtered=events.filter(e=>{const d=new Date(e.date+"T12:00:00Z"); const iw=isoWeekData(d); return iw.year===y && iw.week===w && matchTech(tech,e.tech);}).sort((a,b)=>a.date.localeCompare(b.date)||(a.time||"99").localeCompare(b.time||"99"));
-  document.getElementById("total").textContent=filtered.length+" "+(filtered.length===1?"evento":"eventos");
-  const ag=document.getElementById("agenda");
-  if(!filtered.length){ag.innerHTML='<div class="empty">No hay eventos para esta semana y este técnico.</div>'; return;}
-  const groups={}; filtered.forEach(e=>(groups[e.date]??=[]).push(e));
-  ag.innerHTML=Object.entries(groups).map(([date,list])=>{ const d=new Date(date+"T12:00:00Z"); return `<section class="day"><div class="dayhead"><h2>${dayTitle(d)}</h2><span class="count">${list.length} ${list.length===1?"evento":"eventos"}</span></div>` + list.map(e=>{ const s=styleFor(e.tech); return `<article class="card" style="background:${s.bg};color:${s.fg}"><h3>${e.title}</h3><div class="tag" style="color:${s.fg}">${e.tech||"Sin técnico"}</div><div class="meta" style="color:${s.fg}"><span>📍 ${e.venue||"Sin recinto"}</span><span>${relojHora(e.time)} ${/^\d{1,2}:\d{2}$/.test((e.time||"").trim()) ? e.time.trim() : "Sin Definir"}</span><span>🔧 ${e.tech||"Sin técnico"}</span></div></article>`; }).join("") + "</section>"; }).join("");
-}
-[wsel,tsel,year].forEach(el=>el.addEventListener("change",render));
-document.getElementById("prev").onclick=()=>{let w=+wsel.value,y=+year.value; if(w===1){w=53;y--} else w--; wsel.value=w; year.value=y; render();};
-document.getElementById("next").onclick=()=>{let w=+wsel.value,y=+year.value; if(w===53){w=1;y++} else w++; wsel.value=w; year.value=y; render();};
-render();
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{
+ mode=b.dataset.filter;
+ document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));
+ apply();
+}));
+tech.addEventListener('change',apply);day.addEventListener('change',apply);
 </script>
 </body>
 </html>
