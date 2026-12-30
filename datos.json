@@ -1,17 +1,20 @@
 {
- "actualizado": "Actualizado a 30 de diciembre de 2026 a las 12:58",
+ "actualizado": "Actualizado a 30 de diciembre de 2026 a las 13:58",
  "fechaReferencia": "2026-12-30",
  "tecnicos": [
   "Bernardo",
+  "Eder",
   "Escudero",
   "Escudero (Sergio de apoyo)",
   "Guillermo",
   "Jose Juan",
+  "José Juan",
   "Luisma",
   "Oscar",
   "Propio",
   "Samuel",
   "Sergio",
+  "Sustituto de Luisma",
   "Óscar"
  ],
  "dias": [
@@ -478,8 +481,8 @@
     },
     {
      "fecha": "2027-01-09",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Samuel",
+     "estado": "sin-confirmar",
      "titulo": "GALA DE MAGIA",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -487,15 +490,15 @@
      "hayNota": false,
      "localidad": "San Juan de Alicante",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Samuel",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-01-09",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION PRINCESAS",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -503,9 +506,9 @@
      "hayNota": false,
      "localidad": "Santander",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -549,8 +552,8 @@
     },
     {
      "fecha": "2027-01-10",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION PRINCESAS",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -558,9 +561,9 @@
      "hayNota": false,
      "localidad": "Valladolid",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -634,8 +637,8 @@
    "actuaciones": [
     {
      "fecha": "2027-01-16",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "José Juan",
+     "estado": "sin-confirmar",
      "titulo": "PERDIDO EN LOS 80",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -643,9 +646,9 @@
      "hayNota": false,
      "localidad": "Madrid",
      "recinto": "Teatro Sofía",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "José Juan",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -799,8 +802,8 @@
     },
     {
      "fecha": "2027-01-23",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -808,9 +811,9 @@
      "hayNota": false,
      "localidad": "Barcelona",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -838,8 +841,8 @@
     },
     {
      "fecha": "2027-01-24",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION PRINCESAS",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -847,9 +850,9 @@
      "hayNota": false,
      "localidad": "Logroño",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -884,8 +887,8 @@
    "actuaciones": [
     {
      "fecha": "2027-01-30",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -893,9 +896,9 @@
      "hayNota": false,
      "localidad": "Arganda del Rey",
      "recinto": "Casablanca Café Teatro",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -907,8 +910,8 @@
    "actuaciones": [
     {
      "fecha": "2027-01-31",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION",
      "hora": "12:30",
      "horaEtiqueta": "hora",
@@ -916,9 +919,9 @@
      "hayNota": false,
      "localidad": "Valladolid",
      "recinto": "TEATRO CERVANTES VALLADOLID",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -1049,8 +1052,8 @@
     },
     {
      "fecha": "2027-02-06",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -1058,9 +1061,9 @@
      "hayNota": false,
      "localidad": "Alicante",
      "recinto": "Teatro Principal de Alicante",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -1129,8 +1132,8 @@
     },
     {
      "fecha": "2027-02-06",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Guillermo",
+     "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1138,9 +1141,9 @@
      "hayNota": false,
      "localidad": "Bogotá",
      "recinto": "Teatro Astor Plaza",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Guillermo",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -1184,8 +1187,8 @@
     },
     {
      "fecha": "2027-02-07",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -1193,15 +1196,15 @@
      "hayNota": false,
      "localidad": "Elche",
      "recinto": "La Lonja",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-02-07",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Guillermo",
+     "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1209,9 +1212,9 @@
      "hayNota": false,
      "localidad": "Medellín",
      "recinto": "Centro de Eventos El Tesoro",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Guillermo",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -1223,8 +1226,8 @@
    "actuaciones": [
     {
      "fecha": "2027-02-12",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1232,9 +1235,9 @@
      "hayNota": false,
      "localidad": "Torre Pacheco",
      "recinto": "Centro de Artes Escénicas (CAES)",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -1278,8 +1281,8 @@
     },
     {
      "fecha": "2027-02-13",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Guillermo",
+     "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1287,9 +1290,9 @@
      "hayNota": false,
      "localidad": "Lima",
      "recinto": "Teatro Mario Vargas Llosa",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Guillermo",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -1411,8 +1414,8 @@
    "actuaciones": [
     {
      "fecha": "2027-02-20",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -1420,9 +1423,9 @@
      "hayNota": false,
      "localidad": "La Nucia",
      "recinto": "Auditori La Nucia",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -1443,8 +1446,8 @@
     },
     {
      "fecha": "2027-02-20",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Guillermo",
+     "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1452,9 +1455,9 @@
      "hayNota": false,
      "localidad": "Quito",
      "recinto": "Teatro San Gabriel",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Guillermo",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -1498,7 +1501,7 @@
    "actuaciones": [
     {
      "fecha": "2027-02-21",
-     "tecnico": "Sergio",
+     "tecnico": "Eder",
      "estado": "sin-confirmar",
      "titulo": "IMAGILUSION",
      "hora": "12:30",
@@ -1507,7 +1510,7 @@
      "hayNota": false,
      "localidad": "Jaén",
      "recinto": "Teatro Infanta Leonor",
-     "tecnicoTexto": "Sergio",
+     "tecnicoTexto": "Eder",
      "estadoClase": "badge badge-amber",
      "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
@@ -1562,8 +1565,8 @@
     },
     {
      "fecha": "2027-02-21",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Guillermo",
+     "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1571,15 +1574,15 @@
      "hayNota": false,
      "localidad": "Cuenca (ecuador)",
      "recinto": "Teatro Carlos Cueva Tamariz",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Guillermo",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-02-21",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1587,15 +1590,15 @@
      "hayNota": false,
      "localidad": "Barcelona",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-02-21",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Samuel",
+     "estado": "sin-confirmar",
      "titulo": "MAGIA DESDE EL FUTURO",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1603,9 +1606,9 @@
      "hayNota": false,
      "localidad": "Elche",
      "recinto": "Gran Teatro",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Samuel",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -1617,8 +1620,8 @@
    "actuaciones": [
     {
      "fecha": "2027-02-23",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1626,9 +1629,9 @@
      "hayNota": false,
      "localidad": "VILLARREAL ✏️ a lápiz",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -1663,8 +1666,8 @@
    "actuaciones": [
     {
      "fecha": "2027-02-26",
-     "tecnico": "Samuel",
-     "estado": "sin-confirmar",
+     "tecnico": "",
+     "estado": "sin-tecnico",
      "titulo": "LOS 2000",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1672,9 +1675,9 @@
      "hayNota": false,
      "localidad": "Amurrio",
      "recinto": "Amurrio Antzokia",
-     "tecnicoTexto": "Samuel",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "tecnicoTexto": "Sin asignar",
+     "estadoClase": "badge badge-red",
+     "estadoTexto": "Sin técnico",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -1702,8 +1705,8 @@
     },
     {
      "fecha": "2027-02-27",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "20:30",
      "horaEtiqueta": "hora",
@@ -1711,9 +1714,9 @@
      "hayNota": false,
      "localidad": "Alcala de Henares",
      "recinto": "ESPACIO CULTURAL ALCALÁ",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -1805,8 +1808,8 @@
     },
     {
      "fecha": "2027-02-28",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -1814,15 +1817,15 @@
      "hayNota": false,
      "localidad": "Murcia",
      "recinto": "Aulas Fundación Murcia",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-02-28",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "19:30",
      "horaEtiqueta": "hora",
@@ -1830,15 +1833,15 @@
      "hayNota": false,
      "localidad": "Mostoles",
      "recinto": "Teatro Del Bosque",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-02-28",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Guillermo",
+     "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1846,9 +1849,9 @@
      "hayNota": false,
      "localidad": "Trui Teatre",
      "recinto": "Trui Teatre",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Guillermo",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -1876,8 +1879,8 @@
     },
     {
      "fecha": "2027-03-05",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Samuel",
+     "estado": "sin-confirmar",
      "titulo": "EL BRUJO",
      "hora": "20:00",
      "horaEtiqueta": "hora",
@@ -1885,9 +1888,9 @@
      "hayNota": false,
      "localidad": "Alicante",
      "recinto": "Teatro Principal Alicante",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Samuel",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -1924,8 +1927,8 @@
     },
     {
      "fecha": "2027-03-05",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -1933,9 +1936,9 @@
      "hayNota": false,
      "localidad": "Haro (la Rioja)",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -1947,8 +1950,8 @@
    "actuaciones": [
     {
      "fecha": "2027-03-06",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION PRINCESAS",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -1956,15 +1959,15 @@
      "hayNota": false,
      "localidad": "Torre Pacheco",
      "recinto": "Centro de Artes Escénicas de Torre Pacheco",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-03-06",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Samuel",
+     "estado": "sin-confirmar",
      "titulo": "MAGO ORBIT",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -1972,9 +1975,9 @@
      "hayNota": false,
      "localidad": "Alicante",
      "recinto": "Teatro Principal Alicante",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Samuel",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -2011,8 +2014,8 @@
     },
     {
      "fecha": "2027-03-06",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -2020,9 +2023,9 @@
      "hayNota": false,
      "localidad": "Valladolid",
      "recinto": "Teatro Cervantes",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -2066,8 +2069,8 @@
     },
     {
      "fecha": "2027-03-07",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Samuel",
+     "estado": "sin-confirmar",
      "titulo": "MAGO KARLUS",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -2075,9 +2078,9 @@
      "hayNota": false,
      "localidad": "Alicante",
      "recinto": "Teatro Principal Alicante",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Samuel",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -2098,8 +2101,8 @@
     },
     {
      "fecha": "2027-03-07",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Guillermo",
+     "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -2107,15 +2110,15 @@
      "hayNota": false,
      "localidad": "Cartagena",
      "recinto": "Centro Cultural Ramón Alonso Luzzy",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Guillermo",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-03-07",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Guillermo",
+     "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -2123,15 +2126,15 @@
      "hayNota": false,
      "localidad": "Madrid",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Guillermo",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-03-07",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -2139,9 +2142,9 @@
      "hayNota": false,
      "localidad": "Valencia",
      "recinto": "La Plazeta",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -2201,8 +2204,8 @@
    "actuaciones": [
     {
      "fecha": "2027-03-12",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "21:00",
      "horaEtiqueta": "hora",
@@ -2210,9 +2213,9 @@
      "hayNota": false,
      "localidad": "Linares",
      "recinto": "Teatro Principal de Linares",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -2343,8 +2346,8 @@
     },
     {
      "fecha": "2027-03-14",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Sustituto de Luisma",
+     "estado": "sin-confirmar",
      "titulo": "EL RARO DE LOS 90",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -2352,15 +2355,15 @@
      "hayNota": false,
      "localidad": "Barcelona",
      "recinto": "Recinto por confirmar",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Sustituto de Luisma",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-03-14",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Eder",
+     "estado": "sin-confirmar",
      "titulo": "IMAGILUSION PRINCESAS",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -2368,9 +2371,9 @@
      "hayNota": false,
      "localidad": "Real de Gandía",
      "recinto": "Casa de Cultura Alcalde José Blay Espí",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Eder",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -2467,8 +2470,8 @@
    "actuaciones": [
     {
      "fecha": "2027-03-21",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Guillermo",
+     "estado": "sin-confirmar",
      "titulo": "DREAMING BUBBLES",
      "hora": "11:30",
      "horaEtiqueta": "hora",
@@ -2476,9 +2479,9 @@
      "hayNota": false,
      "localidad": "Milán",
      "recinto": "Teatro Martinitt",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Guillermo",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
