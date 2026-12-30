@@ -1,11 +1,12 @@
 {
- "actualizado": "Actualizado a 30 de diciembre de 2026 a las 12:34",
+ "actualizado": "Actualizado a 30 de diciembre de 2026 a las 12:58",
  "fechaReferencia": "2026-12-30",
  "tecnicos": [
   "Bernardo",
   "Escudero",
   "Escudero (Sergio de apoyo)",
   "Guillermo",
+  "Jose Juan",
   "Luisma",
   "Oscar",
   "Propio",
@@ -147,8 +148,8 @@
     },
     {
      "fecha": "2027-01-02",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Jose Juan",
+     "estado": "sin-confirmar",
      "titulo": "ARYEL ALTAMAR",
      "hora": "20:30",
      "horaEtiqueta": "hora",
@@ -156,9 +157,9 @@
      "hayNota": false,
      "localidad": "Alguazas",
      "recinto": "Teatro de Alguazas",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Jose Juan",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -202,8 +203,8 @@
     },
     {
      "fecha": "2027-01-03",
-     "tecnico": "",
-     "estado": "sin-tecnico",
+     "tecnico": "Oscar",
+     "estado": "sin-confirmar",
      "titulo": "ARYEL ALTAMAR",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -211,9 +212,9 @@
      "hayNota": false,
      "localidad": "Sax",
      "recinto": "Auditorio de Sax",
-     "tecnicoTexto": "Sin asignar",
-     "estadoClase": "badge badge-red",
-     "estadoTexto": "Sin técnico",
+     "tecnicoTexto": "Oscar",
+     "estadoClase": "badge badge-amber",
+     "estadoTexto": "Sin confirmar",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
