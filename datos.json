@@ -1,5 +1,5 @@
 {
- "actualizado": "Actualizado a 30 de diciembre de 2026 a las 13:58",
+ "actualizado": "Actualizado a 30 de diciembre de 2026 a las 14:10",
  "fechaReferencia": "2026-12-30",
  "tecnicos": [
   "Bernardo",
@@ -152,7 +152,7 @@
     {
      "fecha": "2027-01-02",
      "tecnico": "Jose Juan",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "ARYEL ALTAMAR",
      "hora": "20:30",
      "horaEtiqueta": "hora",
@@ -161,8 +161,8 @@
      "localidad": "Alguazas",
      "recinto": "Teatro de Alguazas",
      "tecnicoTexto": "Jose Juan",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -175,7 +175,7 @@
     {
      "fecha": "2027-01-03",
      "tecnico": "Oscar",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "GALA DE MAGIA",
      "hora": "17:00",
      "horaEtiqueta": "hora",
@@ -184,8 +184,8 @@
      "localidad": "Almoradi",
      "recinto": "Teatro Cortés",
      "tecnicoTexto": "Oscar",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -207,7 +207,7 @@
     {
      "fecha": "2027-01-03",
      "tecnico": "Oscar",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "ARYEL ALTAMAR",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -216,14 +216,14 @@
      "localidad": "Sax",
      "recinto": "Auditorio de Sax",
      "tecnicoTexto": "Oscar",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-01-03",
      "tecnico": "Sergio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "DOS PAYASOS CON MUCHA MAGIA",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -232,14 +232,14 @@
      "localidad": "Pedroñeras",
      "recinto": "Auditorio Municipal",
      "tecnicoTexto": "Sergio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-01-03",
      "tecnico": "Escudero",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "PERDIDO EN LOS 80",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -248,14 +248,14 @@
      "localidad": "Ribaforada",
      "recinto": "Casa de Cultura de Ribaforada",
      "tecnicoTexto": "Escudero",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-01-03",
      "tecnico": "Propio",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "CÁROL TOMÁS EGB",
      "hora": "19:30",
      "horaEtiqueta": "hora",
@@ -264,14 +264,14 @@
      "localidad": "Alfarp",
      "recinto": "L'auditori Municipal d'Alfarp",
      "tecnicoTexto": "Propio",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
      "fecha": "2027-01-03",
      "tecnico": "Óscar",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "IMAGILUSION",
      "hora": "20:00",
      "horaEtiqueta": "hora",
@@ -280,8 +280,8 @@
      "localidad": "San Vicente de Raspeig",
      "recinto": "Recinto por confirmar",
      "tecnicoTexto": "Óscar",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -294,7 +294,7 @@
     {
      "fecha": "2027-01-04",
      "tecnico": "Guillermo",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "DREAMING BUBBLES",
      "hora": "18:00",
      "horaEtiqueta": "hora",
@@ -303,8 +303,8 @@
      "localidad": "Onda",
      "recinto": "Recinto por confirmar",
      "tecnicoTexto": "Guillermo",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     },
     {
@@ -349,7 +349,7 @@
     {
      "fecha": "2027-01-05",
      "tecnico": "Guillermo",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "DREAMING BUBBLES",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -358,8 +358,8 @@
      "localidad": "Quintanar",
      "recinto": "Recinto por confirmar",
      "tecnicoTexto": "Guillermo",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -372,7 +372,7 @@
     {
      "fecha": "2027-01-06",
      "tecnico": "Guillermo",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "DREAMING BUBBLES",
      "hora": "19:00",
      "horaEtiqueta": "hora",
@@ -381,8 +381,8 @@
      "localidad": "(Montealagre del Castillo)",
      "recinto": "Recinto por confirmar",
      "tecnicoTexto": "Guillermo",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-none\">Sin contacto en la base de datos para este recinto.</p></div>"
     }
    ]
@@ -395,7 +395,7 @@
     {
      "fecha": "2027-01-08",
      "tecnico": "Luisma",
-     "estado": "sin-confirmar",
+     "estado": "confirmado",
      "titulo": "EL RARO DE LOS 90",
      "hora": "--:--",
      "horaEtiqueta": "sin hora",
@@ -404,8 +404,8 @@
      "localidad": "Cordoba",
      "recinto": "Recinto por confirmar",
      "tecnicoTexto": "Luisma",
-     "estadoClase": "badge badge-amber",
-     "estadoTexto": "Sin confirmar",
+     "estadoClase": "badge badge-green",
+     "estadoTexto": "Confirmado",
      "detallesHtml": "<div class=\"sala-block\"><h4>TÉCNICO DE SALA</h4><p class=\"sala-name\">Teatro El Brillante <span class=\"chip-status\">Contacto técnico según HDR</span></p><p class=\"sala-line\">Córdoba · Córdoba</p><div class=\"contact-links\"><a class=\"contact-link\" href=\"tel:\"><svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z\"/></svg>Raúl ext. 663 79 56 62</a></div><p class=\"match-warn\"><svg class=\"ico ico-warn\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2 1 21h22L12 2zm1 14h-2v2h2v-2zm0-7h-2v5h2V9z\"/></svg>El calendario no dice el recinto: este es el único recinto de Cordoba en la base de datos.</p></div>"
     },
     {
